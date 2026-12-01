@@ -1,10 +1,10 @@
 #
 # Aggregated Blocklist for AbuseIPDB: A list of the most reported IP addresses.
 #
-# Last updated:           2026-12-01 21:38:16 UTC
+# Last updated:           2026-12-01 22:36:33 UTC
 # Confidence level:       ~100%
 # Filename:               abuseipdb-s100-365d.ipv4
-# Number of ips:          768541
+# Number of ips:          768558
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -247717,6 +247717,7 @@
 66.240.223.202   # US  AS10439   CariNet, Inc.
 66.240.223.208   # US  AS10439   CariNet, Inc.
 66.240.223.214   # US  AS10439   CariNet, Inc.
+66.240.223.226   # US  AS10439   CariNet, Inc.
 66.240.223.230   # US  AS10439   CariNet, Inc.
 66.240.223.240   # US  AS10439   CariNet, Inc.
 66.240.236.0     # US  AS10439   CariNet, Inc.
@@ -268442,6 +268443,10 @@
 77.239.124.223   # NL  AS205089  Alfahost LLC
 77.239.124.224   # NL  AS205089  Alfahost LLC
 77.239.124.225   # NL  AS205089  Alfahost LLC
+77.239.124.226   # NL  AS205089  Alfahost LLC
+77.239.124.227   # NL  AS205089  Alfahost LLC
+77.239.124.228   # NL  AS205089  Alfahost LLC
+77.239.124.229   # NL  AS205089  Alfahost LLC
 77.239.124.233   # NL  AS205089  Alfahost LLC
 77.239.124.234   # NL  AS205089  Alfahost LLC
 77.239.124.235   # NL  AS205089  Alfahost LLC
@@ -273139,6 +273144,8 @@
 80.46.255.217    # GB  AS13285   TalkTalk Communications Limited
 80.47.3.5        # GB  AS13285   TalkTalk Communications Limited
 80.47.3.151      # GB  AS13285   TalkTalk Communications Limited
+80.47.3.155      # GB  AS13285   TalkTalk Communications Limited
+80.47.3.184      # GB  AS13285   TalkTalk Communications Limited
 80.47.6.11       # GB  AS13285   TalkTalk Communications Limited
 80.47.6.53       # GB  AS13285   TalkTalk Communications Limited
 80.47.9.5        # GB  AS13285   TalkTalk Communications Limited
@@ -273880,6 +273887,7 @@
 80.82.68.230     # NL  AS202425  IP Volume inc
 80.82.69.193     # NL  AS202425  IP Volume inc
 80.82.70.24      # NL  AS202425  IP Volume inc
+80.82.70.25      # NL  AS202425  IP Volume inc
 80.82.70.33      # NL  AS202425  IP Volume inc
 80.82.70.40      # NL  AS202425  IP Volume inc
 80.82.70.112     # NL  AS202425  IP Volume inc
@@ -361256,9 +361264,11 @@
 104.249.10.134   # DE  -         -
 104.249.10.138   # DE  -         -
 104.249.10.140   # DE  -         -
+104.249.10.146   # DE  -         -
 104.249.10.155   # DE  -         -
 104.249.10.157   # DE  -         -
 104.249.10.158   # DE  -         -
+104.249.10.163   # DE  -         -
 104.249.10.164   # DE  -         -
 104.249.10.167   # DE  -         -
 104.249.10.170   # DE  -         -
@@ -605846,6 +605856,7 @@
 176.65.134.67    # SI  AS36680   Netiface LLC
 176.65.134.73    # SI  AS36680   Netiface LLC
 176.65.134.76    # SI  AS36680   Netiface LLC
+176.65.134.78    # SI  AS36680   Netiface LLC
 176.65.134.79    # SI  AS36680   Netiface LLC
 176.65.134.92    # SI  AS36680   Netiface LLC
 176.65.134.118   # SI  AS36680   Netiface LLC
@@ -643930,7 +643941,9 @@
 185.16.38.166    # PL  AS201814  MEVSPACE sp. z o.o.
 185.16.38.168    # PL  AS201814  MEVSPACE sp. z o.o.
 185.16.38.180    # PL  AS201814  MEVSPACE sp. z o.o.
+185.16.38.185    # PL  AS201814  MEVSPACE sp. z o.o.
 185.16.38.205    # PL  AS201814  MEVSPACE sp. z o.o.
+185.16.38.211    # PL  AS201814  MEVSPACE sp. z o.o.
 185.16.38.215    # PL  AS201814  MEVSPACE sp. z o.o.
 185.16.38.216    # PL  AS201814  MEVSPACE sp. z o.o.
 185.16.38.248    # PL  AS201814  MEVSPACE sp. z o.o.
@@ -643947,6 +643960,7 @@
 185.16.39.40     # PL  AS201814  MEVSPACE sp. z o.o.
 185.16.39.43     # PL  AS201814  MEVSPACE sp. z o.o.
 185.16.39.49     # PL  AS201814  MEVSPACE sp. z o.o.
+185.16.39.50     # PL  AS201814  MEVSPACE sp. z o.o.
 185.16.39.52     # PL  AS201814  MEVSPACE sp. z o.o.
 185.16.39.59     # PL  AS201814  MEVSPACE sp. z o.o.
 185.16.39.60     # PL  AS201814  MEVSPACE sp. z o.o.
@@ -690647,6 +690661,7 @@
 193.34.212.123   # PL  AS201814  MEVSPACE sp. z o.o.
 193.34.212.124   # PL  AS201814  MEVSPACE sp. z o.o.
 193.34.212.128   # PL  AS201814  MEVSPACE sp. z o.o.
+193.34.212.131   # PL  AS201814  MEVSPACE sp. z o.o.
 193.34.212.136   # PL  AS201814  MEVSPACE sp. z o.o.
 193.34.212.145   # PL  AS201814  MEVSPACE sp. z o.o.
 193.34.212.154   # PL  AS201814  MEVSPACE sp. z o.o.
@@ -692269,6 +692284,7 @@
 193.47.62.69     # US  AS199959  GWY IT PTY LTD
 193.47.62.81     # US  AS199959  GWY IT PTY LTD
 193.47.62.82     # US  AS199959  GWY IT PTY LTD
+193.47.62.88     # US  AS199959  GWY IT PTY LTD
 193.47.62.89     # US  AS199959  GWY IT PTY LTD
 193.47.62.94     # US  AS199959  GWY IT PTY LTD
 193.47.62.95     # US  AS199959  GWY IT PTY LTD
@@ -701001,6 +701017,7 @@
 195.3.221.158    # PL  AS201814  MEVSPACE sp. z o.o.
 195.3.221.160    # PL  AS201814  MEVSPACE sp. z o.o.
 195.3.221.187    # PL  AS201814  MEVSPACE sp. z o.o.
+195.3.221.248    # PL  AS201814  MEVSPACE sp. z o.o.
 195.3.222.3      # PL  AS201814  MEVSPACE sp. z o.o.
 195.3.222.21     # PL  AS201814  MEVSPACE sp. z o.o.
 195.3.222.22     # PL  AS201814  MEVSPACE sp. z o.o.
