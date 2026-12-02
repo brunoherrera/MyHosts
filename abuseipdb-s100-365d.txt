@@ -1,10 +1,10 @@
 #
 # Aggregated Blocklist for AbuseIPDB: A list of the most reported IP addresses.
 #
-# Last updated:           2026-12-02 13:40:10 UTC
+# Last updated:           2026-12-02 14:40:45 UTC
 # Confidence level:       ~100%
 # Filename:               abuseipdb-s100-365d.ipv4
-# Number of ips:          768570
+# Number of ips:          768692
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -54539,6 +54539,7 @@
 31.128.191.36    # UA  AS50648   PE UAinet
 31.128.191.39    # UA  AS50648   PE UAinet
 31.128.191.41    # UA  AS50648   PE UAinet
+31.128.191.44    # UA  AS50648   PE UAinet
 31.128.191.47    # UA  AS50648   PE UAinet
 31.128.191.50    # UA  AS50648   PE UAinet
 31.128.191.53    # UA  AS50648   PE UAinet
@@ -54551,6 +54552,7 @@
 31.128.191.72    # UA  AS50648   PE UAinet
 31.128.191.76    # UA  AS50648   PE UAinet
 31.128.191.77    # UA  AS50648   PE UAinet
+31.128.191.78    # UA  AS50648   PE UAinet
 31.128.191.79    # UA  AS50648   PE UAinet
 31.128.191.82    # UA  AS50648   PE UAinet
 31.128.191.84    # UA  AS50648   PE UAinet
@@ -54558,6 +54560,7 @@
 31.128.191.86    # UA  AS50648   PE UAinet
 31.128.191.95    # UA  AS50648   PE UAinet
 31.128.191.104   # UA  AS50648   PE UAinet
+31.128.191.109   # UA  AS50648   PE UAinet
 31.128.191.110   # UA  AS50648   PE UAinet
 31.128.191.111   # UA  AS50648   PE UAinet
 31.128.191.112   # UA  AS50648   PE UAinet
@@ -54566,23 +54569,30 @@
 31.128.191.129   # UA  AS50648   PE UAinet
 31.128.191.130   # UA  AS50648   PE UAinet
 31.128.191.131   # UA  AS50648   PE UAinet
+31.128.191.137   # UA  AS50648   PE UAinet
 31.128.191.138   # UA  AS50648   PE UAinet
 31.128.191.141   # UA  AS50648   PE UAinet
 31.128.191.144   # UA  AS50648   PE UAinet
 31.128.191.146   # UA  AS50648   PE UAinet
 31.128.191.151   # UA  AS50648   PE UAinet
 31.128.191.152   # UA  AS50648   PE UAinet
+31.128.191.156   # UA  AS50648   PE UAinet
 31.128.191.158   # UA  AS50648   PE UAinet
 31.128.191.159   # UA  AS50648   PE UAinet
+31.128.191.168   # UA  AS50648   PE UAinet
+31.128.191.173   # UA  AS50648   PE UAinet
 31.128.191.175   # UA  AS50648   PE UAinet
 31.128.191.177   # UA  AS50648   PE UAinet
+31.128.191.183   # UA  AS50648   PE UAinet
 31.128.191.185   # UA  AS50648   PE UAinet
 31.128.191.188   # UA  AS50648   PE UAinet
 31.128.191.190   # UA  AS50648   PE UAinet
 31.128.191.192   # UA  AS50648   PE UAinet
 31.128.191.197   # UA  AS50648   PE UAinet
 31.128.191.202   # UA  AS50648   PE UAinet
+31.128.191.204   # UA  AS50648   PE UAinet
 31.128.191.205   # UA  AS50648   PE UAinet
+31.128.191.207   # UA  AS50648   PE UAinet
 31.128.191.211   # UA  AS50648   PE UAinet
 31.128.191.212   # UA  AS50648   PE UAinet
 31.128.191.213   # UA  AS50648   PE UAinet
@@ -54591,6 +54601,7 @@
 31.128.191.221   # UA  AS50648   PE UAinet
 31.128.191.226   # UA  AS50648   PE UAinet
 31.128.191.227   # UA  AS50648   PE UAinet
+31.128.191.229   # UA  AS50648   PE UAinet
 31.128.191.231   # UA  AS50648   PE UAinet
 31.128.191.233   # UA  AS50648   PE UAinet
 31.128.191.234   # UA  AS50648   PE UAinet
@@ -168375,13 +168386,89 @@
 45.8.46.16       # RO  AS49468   MAGIT'ST SRL
 45.8.46.66       # RO  AS49468   MAGIT'ST SRL
 45.8.47.146      # RO  AS49468   MAGIT'ST SRL
+45.8.68.1        # JP  -         -
+45.8.68.2        # JP  -         -
 45.8.68.6        # JP  -         -
+45.8.68.9        # JP  -         -
+45.8.68.12       # JP  -         -
+45.8.68.16       # JP  -         -
+45.8.68.25       # JP  -         -
+45.8.68.27       # JP  -         -
+45.8.68.28       # JP  -         -
+45.8.68.29       # JP  -         -
+45.8.68.34       # JP  -         -
+45.8.68.38       # JP  -         -
+45.8.68.41       # JP  -         -
+45.8.68.43       # JP  -         -
+45.8.68.44       # JP  -         -
 45.8.68.50       # JP  -         -
+45.8.68.56       # JP  -         -
+45.8.68.58       # JP  -         -
 45.8.68.59       # JP  -         -
+45.8.68.60       # JP  -         -
+45.8.68.64       # JP  -         -
+45.8.68.73       # JP  -         -
+45.8.68.74       # JP  -         -
+45.8.68.75       # JP  -         -
 45.8.68.76       # JP  -         -
 45.8.68.78       # JP  -         -
+45.8.68.80       # JP  -         -
+45.8.68.86       # JP  -         -
+45.8.68.87       # JP  -         -
+45.8.68.90       # JP  -         -
+45.8.68.94       # JP  -         -
+45.8.68.96       # JP  -         -
+45.8.68.98       # JP  -         -
+45.8.68.99       # JP  -         -
+45.8.68.101      # JP  -         -
+45.8.68.105      # JP  -         -
+45.8.68.113      # JP  -         -
+45.8.68.117      # JP  -         -
+45.8.68.118      # JP  -         -
+45.8.68.119      # JP  -         -
+45.8.68.122      # JP  -         -
+45.8.68.129      # JP  -         -
+45.8.68.133      # JP  -         -
+45.8.68.136      # JP  -         -
+45.8.68.137      # JP  -         -
+45.8.68.142      # JP  -         -
 45.8.68.144      # JP  -         -
+45.8.68.149      # JP  -         -
+45.8.68.150      # JP  -         -
+45.8.68.151      # JP  -         -
+45.8.68.152      # JP  -         -
+45.8.68.160      # JP  -         -
+45.8.68.163      # JP  -         -
+45.8.68.171      # JP  -         -
+45.8.68.176      # JP  -         -
+45.8.68.177      # JP  -         -
+45.8.68.180      # JP  -         -
+45.8.68.182      # JP  -         -
+45.8.68.184      # JP  -         -
+45.8.68.185      # JP  -         -
 45.8.68.186      # JP  -         -
+45.8.68.189      # JP  -         -
+45.8.68.192      # JP  -         -
+45.8.68.193      # JP  -         -
+45.8.68.195      # JP  -         -
+45.8.68.196      # JP  -         -
+45.8.68.197      # JP  -         -
+45.8.68.199      # JP  -         -
+45.8.68.200      # JP  -         -
+45.8.68.206      # JP  -         -
+45.8.68.208      # JP  -         -
+45.8.68.213      # JP  -         -
+45.8.68.214      # JP  -         -
+45.8.68.223      # JP  -         -
+45.8.68.225      # JP  -         -
+45.8.68.227      # JP  -         -
+45.8.68.232      # JP  -         -
+45.8.68.236      # JP  -         -
+45.8.68.238      # JP  -         -
+45.8.68.241      # JP  -         -
+45.8.68.245      # JP  -         -
+45.8.68.246      # JP  -         -
+45.8.68.250      # JP  -         -
 45.8.93.110      # SE  AS215439  PLAY2GO INTERNATIONAL LIMITED
 45.8.93.163      # SE  AS215439  PLAY2GO INTERNATIONAL LIMITED
 45.8.93.197      # SE  AS215439  PLAY2GO INTERNATIONAL LIMITED
@@ -372949,6 +373036,9 @@
 110.226.114.58   # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 110.226.114.59   # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 110.226.114.61   # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
+110.226.114.63   # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
+110.226.114.66   # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
+110.226.114.68   # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 110.226.114.82   # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 110.226.114.83   # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 110.226.114.87   # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
@@ -372956,6 +373046,7 @@
 110.226.114.96   # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 110.226.114.101  # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 110.226.114.116  # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
+110.226.114.128  # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 110.226.114.129  # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 110.226.114.130  # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 110.226.114.131  # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
@@ -478443,6 +478534,7 @@
 144.124.192.11   # UZ  -         -
 144.124.192.12   # UZ  -         -
 144.124.192.13   # UZ  -         -
+144.124.192.14   # UZ  -         -
 144.124.192.15   # UZ  -         -
 144.124.192.16   # UZ  -         -
 144.124.192.17   # UZ  -         -
@@ -478506,6 +478598,7 @@
 144.124.192.77   # UZ  -         -
 144.124.192.78   # UZ  -         -
 144.124.192.79   # UZ  -         -
+144.124.192.81   # UZ  -         -
 144.124.192.82   # UZ  -         -
 144.124.192.83   # UZ  -         -
 144.124.192.84   # UZ  -         -
@@ -478523,6 +478616,7 @@
 144.124.192.98   # UZ  -         -
 144.124.192.99   # UZ  -         -
 144.124.192.100  # UZ  -         -
+144.124.192.101  # UZ  -         -
 144.124.192.102  # UZ  -         -
 144.124.192.103  # UZ  -         -
 144.124.192.104  # UZ  -         -
@@ -488462,6 +488556,7 @@
 147.182.149.47   # CA  AS14061   DigitalOcean, LLC
 147.182.149.74   # CA  AS14061   DigitalOcean, LLC
 147.182.149.75   # CA  AS14061   DigitalOcean, LLC
+147.182.149.80   # CA  AS14061   DigitalOcean, LLC
 147.182.149.111  # CA  AS14061   DigitalOcean, LLC
 147.182.149.146  # CA  AS14061   DigitalOcean, LLC
 147.182.149.150  # CA  AS14061   DigitalOcean, LLC
@@ -518706,6 +518801,7 @@
 158.173.241.69   # NL  -         -
 158.173.241.72   # NL  -         -
 158.173.241.80   # NL  -         -
+158.173.241.87   # NL  -         -
 158.173.241.89   # NL  -         -
 158.173.241.92   # NL  -         -
 158.173.241.98   # NL  -         -
@@ -518713,6 +518809,7 @@
 158.173.241.103  # NL  -         -
 158.173.241.104  # NL  -         -
 158.173.241.108  # NL  -         -
+158.173.241.111  # NL  -         -
 158.173.241.116  # NL  -         -
 158.173.241.117  # NL  -         -
 158.173.241.121  # NL  -         -
@@ -518737,6 +518834,7 @@
 158.173.241.180  # NL  -         -
 158.173.241.181  # NL  -         -
 158.173.241.183  # NL  -         -
+158.173.241.184  # NL  -         -
 158.173.241.190  # NL  -         -
 158.173.241.196  # NL  -         -
 158.173.241.197  # NL  -         -
@@ -519172,6 +519270,7 @@
 159.26.119.143   # JP  AS208172  Proton AG
 159.26.119.186   # JP  AS208172  Proton AG
 159.26.120.2     # UA  AS208172  Proton AG
+159.26.120.5     # UA  AS208172  Proton AG
 159.26.120.8     # UA  AS208172  Proton AG
 159.26.120.10    # UA  AS208172  Proton AG
 159.26.120.16    # UA  AS208172  Proton AG
@@ -519183,6 +519282,7 @@
 159.26.120.35    # UA  AS208172  Proton AG
 159.26.120.37    # UA  AS208172  Proton AG
 159.26.120.39    # UA  AS208172  Proton AG
+159.26.120.42    # UA  AS208172  Proton AG
 159.26.120.43    # UA  AS208172  Proton AG
 159.26.120.45    # UA  AS208172  Proton AG
 159.26.120.47    # UA  AS208172  Proton AG
@@ -524207,6 +524307,7 @@
 159.89.229.230   # US  AS14061   DigitalOcean, LLC
 159.89.229.232   # US  AS14061   DigitalOcean, LLC
 159.89.230.2     # US  AS14061   DigitalOcean, LLC
+159.89.230.8     # US  AS14061   DigitalOcean, LLC
 159.89.230.24    # US  AS14061   DigitalOcean, LLC
 159.89.230.25    # US  AS14061   DigitalOcean, LLC
 159.89.230.36    # US  AS14061   DigitalOcean, LLC
@@ -625054,6 +625155,7 @@
 179.61.154.105   # BR  AS269070  Hostzone Tecnologia LTDA
 179.61.154.130   # BR  AS269070  Hostzone Tecnologia LTDA
 179.61.154.138   # BR  AS269070  Hostzone Tecnologia LTDA
+179.61.154.140   # BR  AS269070  Hostzone Tecnologia LTDA
 179.61.154.144   # BR  AS269070  Hostzone Tecnologia LTDA
 179.61.154.156   # BR  AS269070  Hostzone Tecnologia LTDA
 179.61.154.166   # BR  AS269070  Hostzone Tecnologia LTDA
@@ -631740,6 +631842,7 @@
 181.47.126.31    # AR  AS27747   Telecentro S.A.
 181.47.126.33    # AR  AS27747   Telecentro S.A.
 181.47.126.35    # AR  AS27747   Telecentro S.A.
+181.47.126.37    # AR  AS27747   Telecentro S.A.
 181.47.126.38    # AR  AS27747   Telecentro S.A.
 181.47.126.41    # AR  AS27747   Telecentro S.A.
 181.47.126.42    # AR  AS27747   Telecentro S.A.
@@ -631778,6 +631881,7 @@
 181.47.126.188   # AR  AS27747   Telecentro S.A.
 181.47.126.190   # AR  AS27747   Telecentro S.A.
 181.47.126.191   # AR  AS27747   Telecentro S.A.
+181.47.126.196   # AR  AS27747   Telecentro S.A.
 181.47.126.198   # AR  AS27747   Telecentro S.A.
 181.47.126.201   # AR  AS27747   Telecentro S.A.
 181.47.126.202   # AR  AS27747   Telecentro S.A.
@@ -655613,6 +655717,8 @@
 185.253.97.234   # NO  AS9009    M247 Europe SRL
 185.253.97.235   # NO  AS9009    M247 Europe SRL
 185.253.97.244   # NO  AS9009    M247 Europe SRL
+185.253.97.248   # NO  AS9009    M247 Europe SRL
+185.253.97.250   # NO  AS9009    M247 Europe SRL
 185.253.97.251   # NO  AS9009    M247 Europe SRL
 185.253.97.254   # NO  AS9009    M247 Europe SRL
 185.253.116.196  # FR  AS59711   HZ Hosting Ltd
@@ -686170,6 +686276,7 @@
 192.95.10.204    # CA  AS16276   OVH SAS
 192.95.10.206    # CA  AS16276   OVH SAS
 192.95.10.215    # CA  AS16276   OVH SAS
+192.95.10.216    # CA  AS16276   OVH SAS
 192.95.10.217    # CA  AS16276   OVH SAS
 192.95.10.218    # CA  AS16276   OVH SAS
 192.95.20.52     # CA  AS16276   OVH SAS
@@ -686891,10 +686998,20 @@
 192.155.89.249   # US  AS63949   Akamai Connected Cloud
 192.155.89.251   # US  AS63949   Akamai Connected Cloud
 192.155.90.19    # US  AS63949   Akamai Connected Cloud
+192.155.90.42    # US  AS63949   Akamai Connected Cloud
+192.155.90.44    # US  AS63949   Akamai Connected Cloud
+192.155.90.69    # US  AS63949   Akamai Connected Cloud
 192.155.90.80    # US  AS63949   Akamai Connected Cloud
+192.155.90.115   # US  AS63949   Akamai Connected Cloud
 192.155.90.118   # US  AS63949   Akamai Connected Cloud
+192.155.90.147   # US  AS63949   Akamai Connected Cloud
+192.155.90.194   # US  AS63949   Akamai Connected Cloud
+192.155.90.197   # US  AS63949   Akamai Connected Cloud
 192.155.90.200   # US  AS63949   Akamai Connected Cloud
+192.155.90.202   # US  AS63949   Akamai Connected Cloud
+192.155.90.204   # US  AS63949   Akamai Connected Cloud
 192.155.90.220   # US  AS63949   Akamai Connected Cloud
+192.155.90.222   # US  AS63949   Akamai Connected Cloud
 192.155.91.10    # US  AS63949   Akamai Connected Cloud
 192.155.91.103   # US  AS63949   Akamai Connected Cloud
 192.155.91.167   # US  AS63949   Akamai Connected Cloud
@@ -717753,14 +717870,18 @@
 202.47.55.46     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.48     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.53     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+202.47.55.54     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.68     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+202.47.55.76     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.77     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+202.47.55.81     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.85     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.91     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.104    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.106    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.107    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.125    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+202.47.55.132    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.134    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.138    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.141    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -717772,6 +717893,7 @@
 202.47.55.177    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.180    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.55.188    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+202.47.55.194    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.56.20     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.56.47     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.56.55     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
