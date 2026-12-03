@@ -1,10 +1,10 @@
 #
 # Aggregated Blocklist for AbuseIPDB: A list of the most reported IP addresses.
 #
-# Last updated:           2026-12-03 03:43:24 UTC
+# Last updated:           2026-12-03 04:42:17 UTC
 # Confidence level:       ~100%
 # Filename:               abuseipdb-s100-365d.ipv4
-# Number of ips:          768117
+# Number of ips:          768153
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -147513,6 +147513,7 @@
 38.51.31.0       # AR  AS174     Cogent Communications, LLC
 38.51.31.1       # AR  AS174     Cogent Communications, LLC
 38.51.31.2       # AR  AS174     Cogent Communications, LLC
+38.51.31.6       # AR  AS174     Cogent Communications, LLC
 38.51.31.8       # AR  AS174     Cogent Communications, LLC
 38.51.31.10      # AR  AS174     Cogent Communications, LLC
 38.51.31.17      # AR  AS174     Cogent Communications, LLC
@@ -285842,6 +285843,7 @@
 85.11.167.8      # NL  AS213438  ColocaTel Inc.
 85.11.167.11     # NL  AS213438  ColocaTel Inc.
 85.11.167.12     # NL  AS213438  ColocaTel Inc.
+85.11.167.13     # NL  AS213438  ColocaTel Inc.
 85.11.167.15     # NL  AS213438  ColocaTel Inc.
 85.11.167.16     # NL  AS213438  ColocaTel Inc.
 85.11.167.17     # NL  AS213438  ColocaTel Inc.
@@ -287527,6 +287529,7 @@
 85.154.146.145   # OM  AS28885   OmanTel NAP
 85.154.147.59    # OM  AS28885   OmanTel NAP
 85.154.151.236   # OM  AS28885   OmanTel NAP
+85.155.14.2      # ES  -         -
 85.155.14.11     # ES  -         -
 85.155.14.14     # ES  -         -
 85.155.14.15     # ES  -         -
@@ -325860,6 +325863,7 @@
 101.36.127.166   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.127.183   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.127.189   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+101.36.127.211   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.127.212   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.127.228   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.128.39    # CN  AS23724   IDC, China Telecommunications Corporation
@@ -327034,16 +327038,26 @@
 101.53.225.205   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.225.213   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.225.215   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.228.18    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.21    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.46    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.49    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.228.61    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.228.115   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.228.116   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.228.137   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.228.142   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.165   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.169   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.228.185   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.191   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.192   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.193   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.228.201   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.210   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.228.216   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.226   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.228.227   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.229.10    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.229.17    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.229.87    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -340047,9 +340061,12 @@
 103.129.114.217  # BD  AS138183  Computer Mate
 103.129.114.226  # BD  AS138183  Computer Mate
 103.129.114.228  # BD  AS138183  Computer Mate
+103.129.125.169  # PH  AS151066  Imperial network inc
 103.129.125.170  # PH  AS151066  Imperial network inc
 103.129.125.171  # PH  AS151066  Imperial network inc
+103.129.125.172  # PH  AS151066  Imperial network inc
 103.129.125.173  # PH  AS151066  Imperial network inc
+103.129.125.174  # PH  AS151066  Imperial network inc
 103.129.125.175  # PH  AS151066  Imperial network inc
 103.129.127.73   # VN  AS135918  VIET DIGITAL TECHNOLOGY LIABILITY COMPANY
 103.129.127.170  # VN  AS135918  VIET DIGITAL TECHNOLOGY LIABILITY COMPANY
@@ -518420,6 +518437,7 @@
 158.173.241.121  # NL  -         -
 158.173.241.131  # NL  -         -
 158.173.241.134  # NL  -         -
+158.173.241.137  # NL  -         -
 158.173.241.143  # NL  -         -
 158.173.241.144  # NL  -         -
 158.173.241.146  # NL  -         -
@@ -643135,23 +643153,38 @@
 185.13.225.227   # NL  AS212238  Datacamp Limited
 185.13.228.45    # IR  AS60976   Parsan Lin Co. PJS
 185.14.4.0       # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.3       # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.4       # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.11      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.14      # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.27      # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.44      # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.46      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.68      # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.71      # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.76      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.77      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.78      # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.90      # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.107     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.113     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.121     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.145     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.162     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.172     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.186     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.193     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.198     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.199     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.211     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.212     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.216     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.228     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.238     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.239     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.243     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.250     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.253     # RU  AS62040   Innovative Telecommunications LLC
 185.14.17.152    # RU  AS25591   BCLan LLC
 185.14.31.48     # NL  AS21100   GREEN FLOID LLC
 185.14.57.224    # ES  AS202054  GRUPO SYS4NET, S.L.
@@ -655864,6 +655897,7 @@
 186.19.123.44    # AR  AS27747   Telecentro S.A.
 186.19.123.45    # AR  AS27747   Telecentro S.A.
 186.19.123.47    # AR  AS27747   Telecentro S.A.
+186.19.123.48    # AR  AS27747   Telecentro S.A.
 186.19.123.49    # AR  AS27747   Telecentro S.A.
 186.19.123.50    # AR  AS27747   Telecentro S.A.
 186.19.123.51    # AR  AS27747   Telecentro S.A.
@@ -655891,6 +655925,7 @@
 186.19.123.76    # AR  AS27747   Telecentro S.A.
 186.19.123.77    # AR  AS27747   Telecentro S.A.
 186.19.123.78    # AR  AS27747   Telecentro S.A.
+186.19.123.79    # AR  AS27747   Telecentro S.A.
 186.19.123.80    # AR  AS27747   Telecentro S.A.
 186.19.123.81    # AR  AS27747   Telecentro S.A.
 186.19.123.82    # AR  AS27747   Telecentro S.A.
@@ -754570,6 +754605,7 @@
 217.19.30.210    # NL  AS25596   Odido Netherlands B.V.
 217.19.30.213    # NL  AS25596   Odido Netherlands B.V.
 217.19.30.219    # NL  AS25596   Odido Netherlands B.V.
+217.19.30.250    # NL  AS25596   Odido Netherlands B.V.
 217.19.114.137   # RU  AS3216    PJSC "Vimpelcom"
 217.19.214.128   # MD  AS1547    INTERDNESTRKOM, Sovmestnoe Zakrytoe Aktsionernoe Obshchestvo
 217.19.214.134   # MD  AS1547    INTERDNESTRKOM, Sovmestnoe Zakrytoe Aktsionernoe Obshchestvo
