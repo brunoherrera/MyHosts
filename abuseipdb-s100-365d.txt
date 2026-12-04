@@ -1,10 +1,10 @@
 #
 # Aggregated Blocklist for AbuseIPDB: A list of the most reported IP addresses.
 #
-# Last updated:           2026-12-04 07:33:42 UTC
+# Last updated:           2026-12-04 08:34:50 UTC
 # Confidence level:       ~100%
 # Filename:               abuseipdb-s100-365d.ipv4
-# Number of ips:          769250
+# Number of ips:          769267
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -341603,6 +341603,7 @@
 103.134.217.7    # NP  AS151396  Sajilo Net Pvt Ltd
 103.134.217.14   # NP  AS151396  Sajilo Net Pvt Ltd
 103.134.217.17   # NP  AS151396  Sajilo Net Pvt Ltd
+103.134.217.23   # NP  AS151396  Sajilo Net Pvt Ltd
 103.134.217.24   # NP  AS151396  Sajilo Net Pvt Ltd
 103.134.217.27   # NP  AS151396  Sajilo Net Pvt Ltd
 103.134.217.50   # NP  AS151396  Sajilo Net Pvt Ltd
@@ -353175,6 +353176,8 @@
 104.28.218.187   # AE  AS13335   Cloudflare, Inc.
 104.28.219.12    # AL  AS13335   Cloudflare, Inc.
 104.28.219.13    # AL  AS13335   Cloudflare, Inc.
+104.28.219.14    # AL  AS13335   Cloudflare, Inc.
+104.28.219.16    # AL  AS13335   Cloudflare, Inc.
 104.28.219.35    # BR  AS13335   Cloudflare, Inc.
 104.28.219.97    # NG  AS13335   Cloudflare, Inc.
 104.28.219.137   # NL  AS13335   Cloudflare, Inc.
@@ -422382,6 +422385,9 @@
 128.75.244.53    # RU  AS52193   EUROCONTACT VELIKY NOVGOROD LLC
 128.75.244.54    # RU  AS52193   EUROCONTACT VELIKY NOVGOROD LLC
 128.75.244.55    # RU  AS52193   EUROCONTACT VELIKY NOVGOROD LLC
+128.75.252.159   # RU  AS3216    PJSC "Vimpelcom"
+128.75.252.162   # RU  AS3216    PJSC "Vimpelcom"
+128.75.252.169   # RU  AS3216    PJSC "Vimpelcom"
 128.75.252.210   # RU  AS3216    PJSC "Vimpelcom"
 128.75.252.213   # RU  AS3216    PJSC "Vimpelcom"
 128.75.252.215   # RU  AS3216    PJSC "Vimpelcom"
@@ -464199,6 +464205,8 @@
 140.99.190.140   # US  AS62240   Clouvider
 140.99.190.146   # US  AS62240   Clouvider
 140.99.190.159   # US  AS62240   Clouvider
+140.99.190.162   # US  AS62240   Clouvider
+140.99.190.165   # US  AS62240   Clouvider
 140.99.190.167   # US  AS62240   Clouvider
 140.99.190.179   # US  AS62240   Clouvider
 140.99.190.181   # US  AS62240   Clouvider
@@ -467683,6 +467691,7 @@
 142.93.126.207   # US  AS14061   DigitalOcean, LLC
 142.93.126.213   # US  AS14061   DigitalOcean, LLC
 142.93.126.230   # US  AS14061   DigitalOcean, LLC
+142.93.126.232   # US  AS14061   DigitalOcean, LLC
 142.93.126.234   # US  AS14061   DigitalOcean, LLC
 142.93.126.238   # US  AS14061   DigitalOcean, LLC
 142.93.127.20    # US  AS14061   DigitalOcean, LLC
@@ -503782,6 +503791,8 @@
 153.117.23.105   # US  -         -
 153.117.24.18    # US  -         -
 153.117.24.21    # US  -         -
+153.117.26.3     # US  -         -
+153.117.26.6     # US  -         -
 153.117.26.8     # US  -         -
 153.117.26.14    # US  -         -
 153.117.26.18    # US  -         -
@@ -598135,6 +598146,7 @@
 173.239.227.57   # US  -         -
 173.239.227.58   # US  -         -
 173.239.227.62   # US  -         -
+173.239.227.63   # US  -         -
 173.239.227.65   # US  -         -
 173.239.227.66   # US  -         -
 173.239.227.70   # US  -         -
@@ -647702,6 +647714,9 @@
 185.120.79.46    # KZ  AS203087  PE Fedinyak Sergey Vyacheslavovich
 185.120.89.11    # RU  AS197152  Comfort XXI Century Ltd.
 185.120.89.23    # RU  AS197152  Comfort XXI Century Ltd.
+185.120.89.46    # RU  AS197152  Comfort XXI Century Ltd.
+185.120.89.53    # RU  AS197152  Comfort XXI Century Ltd.
+185.120.89.56    # RU  AS197152  Comfort XXI Century Ltd.
 185.120.89.61    # RU  AS197152  Comfort XXI Century Ltd.
 185.120.89.67    # RU  AS197152  Comfort XXI Century Ltd.
 185.120.89.73    # RU  AS197152  Comfort XXI Century Ltd.
@@ -657301,6 +657316,7 @@
 186.22.54.65     # AR  AS27747   Telecentro S.A.
 186.22.54.66     # AR  AS27747   Telecentro S.A.
 186.22.54.68     # AR  AS27747   Telecentro S.A.
+186.22.54.80     # AR  AS27747   Telecentro S.A.
 186.22.54.83     # AR  AS27747   Telecentro S.A.
 186.22.54.85     # AR  AS27747   Telecentro S.A.
 186.22.54.96     # AR  AS27747   Telecentro S.A.
@@ -657334,6 +657350,7 @@
 186.22.54.198    # AR  AS27747   Telecentro S.A.
 186.22.54.225    # AR  AS27747   Telecentro S.A.
 186.22.54.234    # AR  AS27747   Telecentro S.A.
+186.22.54.239    # AR  AS27747   Telecentro S.A.
 186.22.54.240    # AR  AS27747   Telecentro S.A.
 186.22.54.242    # AR  AS27747   Telecentro S.A.
 186.22.54.244    # AR  AS27747   Telecentro S.A.
