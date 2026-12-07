@@ -1,10 +1,10 @@
 #
 # Aggregated Blocklist for AbuseIPDB: A list of the most reported IP addresses.
 #
-# Last updated:           2026-12-07 19:42:12 UTC
+# Last updated:           2026-12-07 20:34:11 UTC
 # Confidence level:       ~100%
 # Filename:               abuseipdb-s100-365d.ipv4
-# Number of ips:          773596
+# Number of ips:          773672
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -52530,6 +52530,7 @@
 31.41.69.44      # UA  AS50648   PE UAinet
 31.41.69.49      # UA  AS50648   PE UAinet
 31.41.69.62      # UA  AS50648   PE UAinet
+31.41.69.63      # UA  AS50648   PE UAinet
 31.41.69.89      # UA  AS50648   PE UAinet
 31.41.69.91      # UA  AS50648   PE UAinet
 31.41.69.101     # UA  AS50648   PE UAinet
@@ -52574,12 +52575,14 @@
 31.41.69.186     # UA  AS50648   PE UAinet
 31.41.69.188     # UA  AS50648   PE UAinet
 31.41.69.189     # UA  AS50648   PE UAinet
+31.41.69.191     # UA  AS50648   PE UAinet
 31.41.69.192     # UA  AS50648   PE UAinet
 31.41.69.193     # UA  AS50648   PE UAinet
 31.41.69.194     # UA  AS50648   PE UAinet
 31.41.69.195     # UA  AS50648   PE UAinet
 31.41.69.197     # UA  AS50648   PE UAinet
 31.41.69.199     # UA  AS50648   PE UAinet
+31.41.69.200     # UA  AS50648   PE UAinet
 31.41.69.201     # UA  AS50648   PE UAinet
 31.41.69.202     # UA  AS50648   PE UAinet
 31.41.69.206     # UA  AS50648   PE UAinet
@@ -173141,6 +173144,7 @@
 45.65.225.52     # AR  AS266725  SOLUTION LAN S.A
 45.65.225.53     # AR  AS266725  SOLUTION LAN S.A
 45.65.225.54     # AR  AS266725  SOLUTION LAN S.A
+45.65.225.56     # AR  AS266725  SOLUTION LAN S.A
 45.65.225.57     # AR  AS266725  SOLUTION LAN S.A
 45.65.225.58     # AR  AS266725  SOLUTION LAN S.A
 45.65.225.59     # AR  AS266725  SOLUTION LAN S.A
@@ -173153,6 +173157,7 @@
 45.65.225.73     # AR  AS266725  SOLUTION LAN S.A
 45.65.225.74     # AR  AS266725  SOLUTION LAN S.A
 45.65.225.75     # AR  AS266725  SOLUTION LAN S.A
+45.65.225.85     # AR  AS266725  SOLUTION LAN S.A
 45.65.225.161    # AR  AS266725  SOLUTION LAN S.A
 45.65.225.196    # AR  AS266725  SOLUTION LAN S.A
 45.65.225.229    # AR  AS266725  SOLUTION LAN S.A
@@ -180580,6 +180585,7 @@
 45.115.41.134    # BD  -         -
 45.115.41.137    # BD  -         -
 45.115.41.138    # BD  -         -
+45.115.41.139    # BD  -         -
 45.115.41.141    # BD  -         -
 45.115.41.142    # BD  -         -
 45.115.41.143    # BD  -         -
@@ -227725,6 +227731,7 @@
 59.103.104.0     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 59.103.104.2     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 59.103.104.4     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+59.103.104.7     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 59.103.104.11    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 59.103.104.13    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 59.103.104.18    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -227833,6 +227840,7 @@
 59.103.104.238   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 59.103.104.241   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 59.103.104.242   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+59.103.104.243   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 59.103.104.244   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 59.103.104.246   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 59.103.104.248   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -328088,9 +328096,15 @@
 101.36.121.4     # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.121.22    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.121.31    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+101.36.121.69    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.121.72    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.121.120   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+101.36.121.140   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+101.36.121.157   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+101.36.121.171   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+101.36.121.213   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.121.223   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+101.36.121.227   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.121.238   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.122.13    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 101.36.122.18    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
@@ -333948,6 +333962,7 @@
 102.214.136.52   # LR  AS37094   Orange Liberia, INC
 102.214.136.53   # LR  AS37094   Orange Liberia, INC
 102.214.136.54   # LR  AS37094   Orange Liberia, INC
+102.214.136.154  # LR  AS37094   Orange Liberia, INC
 102.214.136.249  # LR  AS37094   Orange Liberia, INC
 102.214.145.151  # ZA  AS329124  True Technologies cc
 102.214.147.225  # ZA  AS329124  True Technologies cc
@@ -334366,6 +334381,7 @@
 102.219.170.40   # ZA  AS328480  Too Much Wifi
 102.219.170.41   # ZA  AS328480  Too Much Wifi
 102.219.170.42   # ZA  AS328480  Too Much Wifi
+102.219.170.44   # ZA  AS328480  Too Much Wifi
 102.219.170.49   # ZA  AS328480  Too Much Wifi
 102.219.170.50   # ZA  AS328480  Too Much Wifi
 102.219.170.52   # ZA  AS328480  Too Much Wifi
@@ -340503,9 +340519,20 @@
 103.94.129.13    # BD  AS133450  University Of Chittagong
 103.94.129.14    # BD  AS133450  University Of Chittagong
 103.94.129.19    # BD  AS133450  University Of Chittagong
+103.94.129.26    # BD  AS133450  University Of Chittagong
+103.94.129.33    # BD  AS133450  University Of Chittagong
+103.94.129.34    # BD  AS133450  University Of Chittagong
+103.94.129.35    # BD  AS133450  University Of Chittagong
+103.94.129.36    # BD  AS133450  University Of Chittagong
 103.94.129.37    # BD  AS133450  University Of Chittagong
 103.94.129.38    # BD  AS133450  University Of Chittagong
+103.94.129.39    # BD  AS133450  University Of Chittagong
 103.94.129.40    # BD  AS133450  University Of Chittagong
+103.94.129.41    # BD  AS133450  University Of Chittagong
+103.94.129.42    # BD  AS133450  University Of Chittagong
+103.94.129.43    # BD  AS133450  University Of Chittagong
+103.94.129.44    # BD  AS133450  University Of Chittagong
+103.94.129.45    # BD  AS133450  University Of Chittagong
 103.94.129.46    # BD  AS133450  University Of Chittagong
 103.94.131.1     # BD  AS133450  University Of Chittagong
 103.94.131.2     # BD  AS133450  University Of Chittagong
@@ -418904,6 +418931,7 @@
 124.29.221.1     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.6     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.7     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+124.29.221.9     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.15    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.19    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.20    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -418926,6 +418954,7 @@
 124.29.221.137   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.142   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.143   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+124.29.221.145   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.150   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.160   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.165   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -418937,6 +418966,7 @@
 124.29.221.190   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.191   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.196   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+124.29.221.197   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.200   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.214   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.221.216   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -428544,6 +428574,7 @@
 130.12.181.193   # DE  AS36680   Netiface LLC
 130.12.181.195   # DE  AS36680   Netiface LLC
 130.12.181.196   # DE  AS36680   Netiface LLC
+130.12.181.200   # DE  AS36680   Netiface LLC
 130.12.181.202   # DE  AS36680   Netiface LLC
 130.12.181.204   # DE  AS36680   Netiface LLC
 130.12.181.206   # DE  AS36680   Netiface LLC
@@ -464393,6 +464424,7 @@
 139.135.41.214   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 139.135.41.216   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 139.135.41.217   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+139.135.41.218   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 139.135.41.220   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 139.135.41.222   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 139.135.41.225   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -466543,6 +466575,7 @@
 140.99.190.179   # US  AS62240   Clouvider
 140.99.190.181   # US  AS62240   Clouvider
 140.99.190.188   # US  AS62240   Clouvider
+140.99.190.237   # US  AS62240   Clouvider
 140.99.190.240   # US  AS62240   Clouvider
 140.99.190.241   # US  AS62240   Clouvider
 140.99.190.244   # US  AS62240   Clouvider
@@ -473438,10 +473471,18 @@
 143.0.65.221     # AR  AS272006  DOVA SRL
 143.0.66.10      # AR  AS272006  DOVA SRL
 143.0.66.14      # AR  AS272006  DOVA SRL
+143.0.66.21      # AR  AS272006  DOVA SRL
+143.0.66.172     # AR  AS272006  DOVA SRL
+143.0.66.173     # AR  AS272006  DOVA SRL
 143.0.66.184     # AR  AS272006  DOVA SRL
+143.0.66.185     # AR  AS272006  DOVA SRL
 143.0.66.186     # AR  AS272006  DOVA SRL
 143.0.66.187     # AR  AS272006  DOVA SRL
+143.0.66.188     # AR  AS272006  DOVA SRL
+143.0.66.229     # AR  AS272006  DOVA SRL
+143.0.66.234     # AR  AS272006  DOVA SRL
 143.0.66.236     # AR  AS272006  DOVA SRL
+143.0.66.245     # AR  AS272006  DOVA SRL
 143.0.67.72      # AR  AS272006  DOVA SRL
 143.0.67.73      # AR  AS272006  DOVA SRL
 143.0.71.185     # BR  AS265989  GARCIA TELECOMUNICACOES LTDA
@@ -505927,6 +505968,7 @@
 153.117.5.57     # US  -         -
 153.117.5.83     # US  -         -
 153.117.5.85     # US  -         -
+153.117.5.86     # US  -         -
 153.117.5.96     # US  -         -
 153.117.5.108    # US  -         -
 153.117.5.141    # US  -         -
@@ -521726,6 +521768,7 @@
 158.173.74.6     # NL  -         -
 158.173.74.7     # NL  -         -
 158.173.74.8     # NL  -         -
+158.173.74.10    # NL  -         -
 158.173.74.12    # NL  -         -
 158.173.74.13    # NL  -         -
 158.173.74.16    # NL  -         -
@@ -521741,6 +521784,7 @@
 158.173.74.42    # NL  -         -
 158.173.74.43    # NL  -         -
 158.173.74.44    # NL  -         -
+158.173.74.53    # NL  -         -
 158.173.74.54    # NL  -         -
 158.173.74.55    # NL  -         -
 158.173.74.56    # NL  -         -
@@ -521765,6 +521809,7 @@
 158.173.74.99    # NL  -         -
 158.173.74.100   # NL  -         -
 158.173.74.107   # NL  -         -
+158.173.74.108   # NL  -         -
 158.173.74.109   # NL  -         -
 158.173.74.110   # NL  -         -
 158.173.74.111   # NL  -         -
@@ -521811,6 +521856,7 @@
 158.173.74.233   # NL  -         -
 158.173.74.234   # NL  -         -
 158.173.74.236   # NL  -         -
+158.173.74.241   # NL  -         -
 158.173.74.243   # NL  -         -
 158.173.74.248   # NL  -         -
 158.173.74.249   # NL  -         -
@@ -525454,16 +525500,19 @@
 159.65.216.78    # US  AS14061   DigitalOcean, LLC
 159.65.216.79    # US  AS14061   DigitalOcean, LLC
 159.65.216.80    # US  AS14061   DigitalOcean, LLC
+159.65.216.84    # US  AS14061   DigitalOcean, LLC
 159.65.216.89    # US  AS14061   DigitalOcean, LLC
 159.65.216.99    # US  AS14061   DigitalOcean, LLC
 159.65.216.103   # US  AS14061   DigitalOcean, LLC
 159.65.216.104   # US  AS14061   DigitalOcean, LLC
 159.65.216.109   # US  AS14061   DigitalOcean, LLC
+159.65.216.111   # US  AS14061   DigitalOcean, LLC
 159.65.216.113   # US  AS14061   DigitalOcean, LLC
 159.65.216.118   # US  AS14061   DigitalOcean, LLC
 159.65.216.121   # US  AS14061   DigitalOcean, LLC
 159.65.216.133   # US  AS14061   DigitalOcean, LLC
 159.65.216.138   # US  AS14061   DigitalOcean, LLC
+159.65.216.141   # US  AS14061   DigitalOcean, LLC
 159.65.216.144   # US  AS14061   DigitalOcean, LLC
 159.65.216.147   # US  AS14061   DigitalOcean, LLC
 159.65.216.148   # US  AS14061   DigitalOcean, LLC
@@ -525476,6 +525525,7 @@
 159.65.216.202   # US  AS14061   DigitalOcean, LLC
 159.65.216.213   # US  AS14061   DigitalOcean, LLC
 159.65.216.219   # US  AS14061   DigitalOcean, LLC
+159.65.216.239   # US  AS14061   DigitalOcean, LLC
 159.65.217.21    # US  AS14061   DigitalOcean, LLC
 159.65.217.30    # US  AS14061   DigitalOcean, LLC
 159.65.217.49    # US  AS14061   DigitalOcean, LLC
@@ -535919,6 +535969,7 @@
 161.22.33.170    # VE  AS272809  THUNDERNET, C.A.
 161.22.33.172    # VE  AS272809  THUNDERNET, C.A.
 161.22.33.174    # VE  AS272809  THUNDERNET, C.A.
+161.22.33.175    # VE  AS272809  THUNDERNET, C.A.
 161.22.33.185    # VE  AS272809  THUNDERNET, C.A.
 161.22.33.193    # VE  AS272809  THUNDERNET, C.A.
 161.22.33.195    # VE  AS272809  THUNDERNET, C.A.
@@ -611763,6 +611814,7 @@
 176.122.109.131  # UA  AS50581   Ukrainian Telecommunication Group LLC
 176.122.109.133  # UA  AS50581   Ukrainian Telecommunication Group LLC
 176.122.109.135  # UA  AS50581   Ukrainian Telecommunication Group LLC
+176.122.109.137  # UA  AS50581   Ukrainian Telecommunication Group LLC
 176.122.109.141  # UA  AS50581   Ukrainian Telecommunication Group LLC
 176.122.109.142  # UA  AS50581   Ukrainian Telecommunication Group LLC
 176.122.109.144  # UA  AS50581   Ukrainian Telecommunication Group LLC
@@ -611815,6 +611867,7 @@
 176.122.109.248  # UA  AS50581   Ukrainian Telecommunication Group LLC
 176.122.109.249  # UA  AS50581   Ukrainian Telecommunication Group LLC
 176.122.109.250  # UA  AS50581   Ukrainian Telecommunication Group LLC
+176.122.109.251  # UA  AS50581   Ukrainian Telecommunication Group LLC
 176.122.112.18   # UA  AS50581   Ukrainian Telecommunication Group LLC
 176.122.112.135  # UA  AS50581   Ukrainian Telecommunication Group LLC
 176.122.112.197  # UA  AS50581   Ukrainian Telecommunication Group LLC
@@ -611949,6 +612002,7 @@
 176.124.134.168  # UA  AS59652   GOLFSTREAM.NET LLC
 176.124.134.188  # UA  AS59652   GOLFSTREAM.NET LLC
 176.124.134.190  # UA  AS59652   GOLFSTREAM.NET LLC
+176.124.134.195  # UA  AS59652   GOLFSTREAM.NET LLC
 176.124.134.202  # UA  AS59652   GOLFSTREAM.NET LLC
 176.124.134.210  # UA  AS59652   GOLFSTREAM.NET LLC
 176.124.134.212  # UA  AS59652   GOLFSTREAM.NET LLC
@@ -634642,6 +634696,7 @@
 181.46.57.109    # AR  AS27747   Telecentro S.A.
 181.46.57.110    # AR  AS27747   Telecentro S.A.
 181.46.57.111    # AR  AS27747   Telecentro S.A.
+181.46.57.114    # AR  AS27747   Telecentro S.A.
 181.46.57.116    # AR  AS27747   Telecentro S.A.
 181.46.57.120    # AR  AS27747   Telecentro S.A.
 181.46.57.121    # AR  AS27747   Telecentro S.A.
@@ -634672,6 +634727,7 @@
 181.46.57.150    # AR  AS27747   Telecentro S.A.
 181.46.57.151    # AR  AS27747   Telecentro S.A.
 181.46.57.152    # AR  AS27747   Telecentro S.A.
+181.46.57.153    # AR  AS27747   Telecentro S.A.
 181.46.57.154    # AR  AS27747   Telecentro S.A.
 181.46.57.159    # AR  AS27747   Telecentro S.A.
 181.46.57.160    # AR  AS27747   Telecentro S.A.
@@ -635443,6 +635499,7 @@
 181.46.185.39    # AR  AS27747   Telecentro S.A.
 181.46.185.44    # AR  AS27747   Telecentro S.A.
 181.46.185.51    # AR  AS27747   Telecentro S.A.
+181.46.185.63    # AR  AS27747   Telecentro S.A.
 181.46.185.64    # AR  AS27747   Telecentro S.A.
 181.46.185.65    # AR  AS27747   Telecentro S.A.
 181.46.185.66    # AR  AS27747   Telecentro S.A.
@@ -635454,6 +635511,9 @@
 181.46.185.97    # AR  AS27747   Telecentro S.A.
 181.46.185.98    # AR  AS27747   Telecentro S.A.
 181.46.185.102   # AR  AS27747   Telecentro S.A.
+181.46.185.104   # AR  AS27747   Telecentro S.A.
+181.46.185.106   # AR  AS27747   Telecentro S.A.
+181.46.185.108   # AR  AS27747   Telecentro S.A.
 181.46.185.111   # AR  AS27747   Telecentro S.A.
 181.46.185.112   # AR  AS27747   Telecentro S.A.
 181.46.185.113   # AR  AS27747   Telecentro S.A.
@@ -635567,6 +635627,7 @@
 181.46.185.241   # AR  AS27747   Telecentro S.A.
 181.46.185.242   # AR  AS27747   Telecentro S.A.
 181.46.185.243   # AR  AS27747   Telecentro S.A.
+181.46.185.245   # AR  AS27747   Telecentro S.A.
 181.46.185.246   # AR  AS27747   Telecentro S.A.
 181.46.185.248   # AR  AS27747   Telecentro S.A.
 181.46.185.249   # AR  AS27747   Telecentro S.A.
@@ -650380,16 +650441,19 @@
 185.99.5.19      # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.36      # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.38      # GE  AS50257   JV A-Mobile Ltd.
+185.99.5.45      # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.49      # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.57      # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.68      # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.73      # GE  AS50257   JV A-Mobile Ltd.
+185.99.5.86      # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.110     # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.128     # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.134     # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.136     # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.137     # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.141     # GE  AS50257   JV A-Mobile Ltd.
+185.99.5.153     # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.168     # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.176     # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.181     # GE  AS50257   JV A-Mobile Ltd.
@@ -652913,9 +652977,16 @@
 185.174.139.10   # RU  AS50113   FIRST SERVER LIMITED
 185.174.139.67   # RU  AS50113   FIRST SERVER LIMITED
 185.174.156.129  # ES  AS203020  HostRoyale Technologies Pvt Ltd
+185.174.159.106  # EE  AS203020  HostRoyale Technologies Pvt Ltd
+185.174.159.108  # EE  AS203020  HostRoyale Technologies Pvt Ltd
+185.174.159.110  # EE  AS203020  HostRoyale Technologies Pvt Ltd
 185.174.159.112  # EE  AS203020  HostRoyale Technologies Pvt Ltd
+185.174.159.114  # EE  AS203020  HostRoyale Technologies Pvt Ltd
 185.174.159.116  # EE  AS203020  HostRoyale Technologies Pvt Ltd
+185.174.159.118  # EE  AS203020  HostRoyale Technologies Pvt Ltd
 185.174.159.120  # EE  AS203020  HostRoyale Technologies Pvt Ltd
+185.174.159.122  # EE  AS203020  HostRoyale Technologies Pvt Ltd
+185.174.159.124  # EE  AS203020  HostRoyale Technologies Pvt Ltd
 185.174.159.195  # EE  AS203020  HostRoyale Technologies Pvt Ltd
 185.174.165.171  # RU  AS41722   Miran Ltd.
 185.174.182.226  # ES  AS47164   Manuel Lozano Ruiz
@@ -761160,7 +761231,9 @@
 217.113.18.82    # AM  AS207810  "Virus Net" LLC
 217.113.18.84    # AM  AS207810  "Virus Net" LLC
 217.113.18.91    # AM  AS207810  "Virus Net" LLC
+217.113.18.92    # AM  AS207810  "Virus Net" LLC
 217.113.18.97    # AM  AS207810  "Virus Net" LLC
+217.113.18.99    # AM  AS207810  "Virus Net" LLC
 217.113.18.124   # AM  AS207810  "Virus Net" LLC
 217.113.18.130   # AM  AS207810  "Virus Net" LLC
 217.113.18.131   # AM  AS207810  "Virus Net" LLC
@@ -761171,12 +761244,15 @@
 217.113.18.138   # AM  AS207810  "Virus Net" LLC
 217.113.18.142   # AM  AS207810  "Virus Net" LLC
 217.113.18.146   # AM  AS207810  "Virus Net" LLC
+217.113.18.149   # AM  AS207810  "Virus Net" LLC
 217.113.18.154   # AM  AS207810  "Virus Net" LLC
 217.113.18.155   # AM  AS207810  "Virus Net" LLC
+217.113.18.156   # AM  AS207810  "Virus Net" LLC
 217.113.18.162   # AM  AS207810  "Virus Net" LLC
 217.113.18.163   # AM  AS207810  "Virus Net" LLC
 217.113.18.164   # AM  AS207810  "Virus Net" LLC
 217.113.18.171   # AM  AS207810  "Virus Net" LLC
+217.113.18.181   # AM  AS207810  "Virus Net" LLC
 217.113.18.187   # AM  AS207810  "Virus Net" LLC
 217.113.18.193   # AM  AS207810  "Virus Net" LLC
 217.113.18.197   # AM  AS207810  "Virus Net" LLC
