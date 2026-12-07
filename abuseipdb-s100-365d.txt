@@ -1,10 +1,10 @@
 #
 # Aggregated Blocklist for AbuseIPDB: A list of the most reported IP addresses.
 #
-# Last updated:           2026-12-07 12:38:47 UTC
+# Last updated:           2026-12-07 13:34:06 UTC
 # Confidence level:       ~100%
 # Filename:               abuseipdb-s100-365d.ipv4
-# Number of ips:          773054
+# Number of ips:          773089
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -218448,6 +218448,7 @@
 51.254.47.70     # FR  AS16276   OVH SAS
 51.254.55.229    # FR  AS16276   OVH SAS
 51.254.59.113    # FR  AS16276   OVH SAS
+51.254.59.114    # FR  AS16276   OVH SAS
 51.254.59.115    # FR  AS16276   OVH SAS
 51.254.59.116    # FR  AS16276   OVH SAS
 51.254.59.117    # FR  AS16276   OVH SAS
@@ -251061,9 +251062,11 @@
 67.207.95.35     # US  AS14061   DigitalOcean, LLC
 67.207.95.37     # US  AS14061   DigitalOcean, LLC
 67.207.95.38     # US  AS14061   DigitalOcean, LLC
+67.207.95.42     # US  AS14061   DigitalOcean, LLC
 67.207.95.46     # US  AS14061   DigitalOcean, LLC
 67.207.95.55     # US  AS14061   DigitalOcean, LLC
 67.207.95.77     # US  AS14061   DigitalOcean, LLC
+67.207.95.98     # US  AS14061   DigitalOcean, LLC
 67.207.95.103    # US  AS14061   DigitalOcean, LLC
 67.207.95.113    # US  AS14061   DigitalOcean, LLC
 67.207.95.121    # US  AS14061   DigitalOcean, LLC
@@ -251073,12 +251076,14 @@
 67.207.95.136    # US  AS14061   DigitalOcean, LLC
 67.207.95.151    # US  AS14061   DigitalOcean, LLC
 67.207.95.156    # US  AS14061   DigitalOcean, LLC
+67.207.95.171    # US  AS14061   DigitalOcean, LLC
 67.207.95.187    # US  AS14061   DigitalOcean, LLC
 67.207.95.192    # US  AS14061   DigitalOcean, LLC
 67.207.95.193    # US  AS14061   DigitalOcean, LLC
 67.207.95.194    # US  AS14061   DigitalOcean, LLC
 67.207.95.197    # US  AS14061   DigitalOcean, LLC
 67.207.95.203    # US  AS14061   DigitalOcean, LLC
+67.207.95.212    # US  AS14061   DigitalOcean, LLC
 67.207.95.216    # US  AS14061   DigitalOcean, LLC
 67.207.95.222    # US  AS14061   DigitalOcean, LLC
 67.207.95.224    # US  AS14061   DigitalOcean, LLC
@@ -329291,6 +329296,7 @@
 101.53.255.1     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.255.46    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.255.72    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.255.77    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.255.79    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.255.82    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.255.91    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -344559,6 +344565,8 @@
 103.152.142.34   # BD  AS140850  Maa Internet Service Provider
 103.152.142.35   # BD  AS140850  Maa Internet Service Provider
 103.152.142.64   # BD  AS140850  Maa Internet Service Provider
+103.152.142.67   # BD  AS140850  Maa Internet Service Provider
+103.152.142.73   # BD  AS140850  Maa Internet Service Provider
 103.152.142.87   # BD  AS140850  Maa Internet Service Provider
 103.152.142.91   # BD  AS140850  Maa Internet Service Provider
 103.152.142.96   # BD  AS140850  Maa Internet Service Provider
@@ -344573,6 +344581,7 @@
 103.152.142.189  # BD  AS140850  Maa Internet Service Provider
 103.152.142.190  # BD  AS140850  Maa Internet Service Provider
 103.152.142.191  # BD  AS140850  Maa Internet Service Provider
+103.152.142.201  # BD  AS140850  Maa Internet Service Provider
 103.152.142.234  # BD  AS140850  Maa Internet Service Provider
 103.152.142.236  # BD  AS140850  Maa Internet Service Provider
 103.152.142.237  # BD  AS140850  Maa Internet Service Provider
@@ -351479,6 +351488,7 @@
 103.235.74.107   # ID  AS141120  PT Warna Data Multimedia
 103.235.74.108   # ID  AS141120  PT Warna Data Multimedia
 103.235.74.110   # ID  AS141120  PT Warna Data Multimedia
+103.235.74.114   # ID  AS141120  PT Warna Data Multimedia
 103.235.74.116   # ID  AS141120  PT Warna Data Multimedia
 103.235.74.118   # ID  AS141120  PT Warna Data Multimedia
 103.235.74.119   # ID  AS141120  PT Warna Data Multimedia
@@ -418807,6 +418817,7 @@
 124.29.226.244   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.226.245   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.226.249   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+124.29.226.251   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.226.254   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.228.180   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 124.29.230.94    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -506430,6 +506441,7 @@
 153.117.34.156   # US  -         -
 153.117.34.157   # US  -         -
 153.117.34.159   # US  -         -
+153.117.34.164   # US  -         -
 153.117.34.166   # US  -         -
 153.117.34.170   # US  -         -
 153.117.34.171   # US  -         -
@@ -507238,6 +507250,7 @@
 153.117.73.80    # US  -         -
 153.117.73.82    # US  -         -
 153.117.73.83    # US  -         -
+153.117.73.84    # US  -         -
 153.117.73.92    # US  -         -
 153.117.73.105   # US  -         -
 153.117.73.117   # US  -         -
@@ -507256,6 +507269,7 @@
 153.117.73.169   # US  -         -
 153.117.73.172   # US  -         -
 153.117.73.191   # US  -         -
+153.117.73.203   # US  -         -
 153.117.76.126   # US  -         -
 153.117.77.100   # US  -         -
 153.117.79.15    # US  -         -
@@ -508537,16 +508551,24 @@
 154.39.81.222    # US  AS140227  Hong Kong Communications International Co., Limited
 154.39.130.24    # PH  AS174     Cogent Communications, LLC
 154.39.242.2     # US  AS174     Cogent Communications, LLC
+154.39.242.6     # US  AS174     Cogent Communications, LLC
+154.39.242.8     # US  AS174     Cogent Communications, LLC
+154.39.242.16    # US  AS174     Cogent Communications, LLC
+154.39.242.20    # US  AS174     Cogent Communications, LLC
 154.39.242.23    # US  AS174     Cogent Communications, LLC
+154.39.242.26    # US  AS174     Cogent Communications, LLC
 154.39.242.28    # US  AS174     Cogent Communications, LLC
 154.39.242.32    # US  AS174     Cogent Communications, LLC
 154.39.242.37    # US  AS174     Cogent Communications, LLC
 154.39.242.38    # US  AS174     Cogent Communications, LLC
 154.39.242.46    # US  AS174     Cogent Communications, LLC
+154.39.242.49    # US  AS174     Cogent Communications, LLC
 154.39.242.52    # US  AS174     Cogent Communications, LLC
 154.39.242.71    # US  AS174     Cogent Communications, LLC
 154.39.242.86    # US  AS174     Cogent Communications, LLC
 154.39.242.88    # US  AS174     Cogent Communications, LLC
+154.39.242.118   # US  AS174     Cogent Communications, LLC
+154.39.242.176   # US  AS174     Cogent Communications, LLC
 154.39.242.216   # US  AS174     Cogent Communications, LLC
 154.40.33.241    # US  AS979     NetLab Global
 154.40.35.189    # US  AS979     NetLab Global
@@ -600528,6 +600550,7 @@
 173.239.224.185  # US  AS396356  Latitude.sh
 173.239.224.186  # US  AS396356  Latitude.sh
 173.239.224.187  # US  AS396356  Latitude.sh
+173.239.224.188  # US  AS396356  Latitude.sh
 173.239.224.189  # US  AS396356  Latitude.sh
 173.239.224.190  # US  AS396356  Latitude.sh
 173.239.224.191  # US  AS396356  Latitude.sh
@@ -635691,6 +635714,7 @@
 181.78.178.74    # PA  -         -
 181.78.178.76    # PA  -         -
 181.78.178.77    # PA  -         -
+181.78.178.153   # PA  -         -
 181.78.178.154   # PA  -         -
 181.78.178.156   # PA  -         -
 181.78.178.210   # PA  -         -
@@ -647064,11 +647088,13 @@
 185.14.4.0       # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.3       # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.4       # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.10      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.11      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.14      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.27      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.44      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.46      # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.59      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.68      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.71      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.76      # RU  AS62040   Innovative Telecommunications LLC
@@ -647082,6 +647108,8 @@
 185.14.4.121     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.145     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.162     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.166     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.170     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.172     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.186     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.193     # RU  AS62040   Innovative Telecommunications LLC
@@ -647090,6 +647118,7 @@
 185.14.4.211     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.212     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.216     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.218     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.228     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.238     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.239     # RU  AS62040   Innovative Telecommunications LLC
@@ -652249,6 +652278,7 @@
 185.169.4.88     # LT  AS209605  UAB Host Baltic
 185.169.4.89     # LT  AS209605  UAB Host Baltic
 185.169.4.90     # LT  AS209605  UAB Host Baltic
+185.169.4.91     # LT  AS209605  UAB Host Baltic
 185.169.4.92     # LT  AS209605  UAB Host Baltic
 185.169.4.94     # LT  AS209605  UAB Host Baltic
 185.169.4.95     # LT  AS209605  UAB Host Baltic
@@ -660042,6 +660072,7 @@
 186.22.13.68     # AR  AS27747   Telecentro S.A.
 186.22.13.69     # AR  AS27747   Telecentro S.A.
 186.22.13.70     # AR  AS27747   Telecentro S.A.
+186.22.13.74     # AR  AS27747   Telecentro S.A.
 186.22.13.75     # AR  AS27747   Telecentro S.A.
 186.22.13.78     # AR  AS27747   Telecentro S.A.
 186.22.13.79     # AR  AS27747   Telecentro S.A.
@@ -660050,6 +660081,7 @@
 186.22.13.84     # AR  AS27747   Telecentro S.A.
 186.22.13.85     # AR  AS27747   Telecentro S.A.
 186.22.13.87     # AR  AS27747   Telecentro S.A.
+186.22.13.88     # AR  AS27747   Telecentro S.A.
 186.22.13.89     # AR  AS27747   Telecentro S.A.
 186.22.13.91     # AR  AS27747   Telecentro S.A.
 186.22.13.92     # AR  AS27747   Telecentro S.A.
@@ -660058,11 +660090,13 @@
 186.22.13.117    # AR  AS27747   Telecentro S.A.
 186.22.13.132    # AR  AS27747   Telecentro S.A.
 186.22.13.140    # AR  AS27747   Telecentro S.A.
+186.22.13.144    # AR  AS27747   Telecentro S.A.
 186.22.13.145    # AR  AS27747   Telecentro S.A.
 186.22.13.150    # AR  AS27747   Telecentro S.A.
 186.22.13.152    # AR  AS27747   Telecentro S.A.
 186.22.13.154    # AR  AS27747   Telecentro S.A.
 186.22.13.163    # AR  AS27747   Telecentro S.A.
+186.22.13.167    # AR  AS27747   Telecentro S.A.
 186.22.13.172    # AR  AS27747   Telecentro S.A.
 186.22.13.174    # AR  AS27747   Telecentro S.A.
 186.22.13.177    # AR  AS27747   Telecentro S.A.
@@ -721857,6 +721891,7 @@
 202.47.51.79     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.51.82     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.51.84     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+202.47.51.88     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.51.90     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.51.97     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.51.101    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
