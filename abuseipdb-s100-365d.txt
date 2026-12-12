@@ -1,10 +1,10 @@
 #
 # Aggregated Blocklist for AbuseIPDB: A list of the most reported IP addresses.
 #
-# Last updated:           2026-12-12 04:38:54 UTC
+# Last updated:           2026-12-12 05:36:33 UTC
 # Confidence level:       ~100%
 # Filename:               abuseipdb-s100-365d.ipv4
-# Number of ips:          774412
+# Number of ips:          774436
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -150149,12 +150149,14 @@
 38.65.147.203    # MX  AS28409   ENI NETWORKS SAPI de CV
 38.65.168.5      # MX  AS174     Cogent Communications, LLC
 38.65.168.10     # MX  AS174     Cogent Communications, LLC
+38.65.168.13     # MX  AS174     Cogent Communications, LLC
 38.65.168.19     # MX  AS174     Cogent Communications, LLC
 38.65.168.114    # MX  AS174     Cogent Communications, LLC
 38.65.168.115    # MX  AS174     Cogent Communications, LLC
 38.65.168.116    # MX  AS174     Cogent Communications, LLC
 38.65.168.117    # MX  AS174     Cogent Communications, LLC
 38.65.168.170    # MX  AS174     Cogent Communications, LLC
+38.65.168.178    # MX  AS174     Cogent Communications, LLC
 38.65.170.66     # MX  AS174     Cogent Communications, LLC
 38.65.186.100    # MX  AS28409   ENI NETWORKS SAPI de CV
 38.65.227.91     # US  AS394303  BigScoots
@@ -170761,6 +170763,7 @@
 45.9.168.235     # HU  AS211619  MAXKO d.o.o.
 45.9.168.238     # HU  AS211619  MAXKO d.o.o.
 45.9.168.244     # HU  AS211619  MAXKO d.o.o.
+45.9.168.251     # HU  AS211619  MAXKO d.o.o.
 45.9.191.184     # NL  AS47583   Hostinger International Limited
 45.9.215.184     # RU  AS35815   LLC Cifrovie Seti Urala
 45.9.229.130     # UZ  AS209033  CityNet LTD
@@ -209346,8 +209349,10 @@
 47.250.178.172   # MY  AS45102   Alibaba (US) Technology Co., Ltd.
 47.250.178.226   # MY  AS45102   Alibaba (US) Technology Co., Ltd.
 47.250.178.249   # MY  AS45102   Alibaba (US) Technology Co., Ltd.
+47.250.179.50    # MY  AS45102   Alibaba (US) Technology Co., Ltd.
 47.250.179.68    # MY  AS45102   Alibaba (US) Technology Co., Ltd.
 47.250.179.142   # MY  AS45102   Alibaba (US) Technology Co., Ltd.
+47.250.179.155   # MY  AS45102   Alibaba (US) Technology Co., Ltd.
 47.250.179.209   # MY  AS45102   Alibaba (US) Technology Co., Ltd.
 47.250.179.221   # MY  AS45102   Alibaba (US) Technology Co., Ltd.
 47.250.179.242   # MY  AS45102   Alibaba (US) Technology Co., Ltd.
@@ -256384,6 +256389,7 @@
 68.225.62.34     # US  AS22773   Cox Communications Inc.
 68.225.62.35     # US  AS22773   Cox Communications Inc.
 68.225.62.36     # US  AS22773   Cox Communications Inc.
+68.225.62.42     # US  AS22773   Cox Communications Inc.
 68.225.62.50     # US  AS22773   Cox Communications Inc.
 68.225.62.52     # US  AS22773   Cox Communications Inc.
 68.225.62.54     # US  AS22773   Cox Communications Inc.
@@ -262013,9 +262019,11 @@
 72.219.228.111   # US  AS22773   Cox Communications Inc.
 72.219.228.112   # US  AS22773   Cox Communications Inc.
 72.219.228.113   # US  AS22773   Cox Communications Inc.
+72.219.228.115   # US  AS22773   Cox Communications Inc.
 72.219.228.140   # US  AS22773   Cox Communications Inc.
 72.219.228.149   # US  AS22773   Cox Communications Inc.
 72.219.228.169   # US  AS22773   Cox Communications Inc.
+72.219.228.171   # US  AS22773   Cox Communications Inc.
 72.219.228.176   # US  AS22773   Cox Communications Inc.
 72.220.15.29     # US  AS22773   Cox Communications Inc.
 72.221.88.20     # US  AS22773   Cox Communications Inc.
@@ -299061,6 +299069,7 @@
 89.38.236.150    # RO  AS8708    DIGI ROMANIA S.A.
 89.38.251.183    # RO  AS34358   Cyber_Folks SRL
 89.39.66.4       # RO  -         -
+89.39.66.231     # RO  -         -
 89.39.66.232     # RO  -         -
 89.39.66.234     # RO  -         -
 89.39.66.244     # RO  -         -
@@ -335768,6 +335777,7 @@
 103.18.14.1      # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.18.14.11     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.18.14.15     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+103.18.14.17     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.18.14.20     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.18.14.24     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.18.14.28     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -354201,6 +354211,7 @@
 104.28.157.140   # IN  AS13335   Cloudflare, Inc.
 104.28.157.141   # IN  AS13335   Cloudflare, Inc.
 104.28.157.142   # IN  AS13335   Cloudflare, Inc.
+104.28.157.143   # IN  AS13335   Cloudflare, Inc.
 104.28.157.144   # IN  AS13335   Cloudflare, Inc.
 104.28.157.145   # IN  AS13335   Cloudflare, Inc.
 104.28.157.146   # IN  AS13335   Cloudflare, Inc.
@@ -355643,8 +355654,11 @@
 104.28.213.2     # EG  AS13335   Cloudflare, Inc.
 104.28.213.36    # US  AS13335   Cloudflare, Inc.
 104.28.213.37    # US  AS13335   Cloudflare, Inc.
+104.28.213.38    # US  AS13335   Cloudflare, Inc.
+104.28.213.39    # US  AS13335   Cloudflare, Inc.
 104.28.213.40    # US  AS13335   Cloudflare, Inc.
 104.28.213.42    # US  AS13335   Cloudflare, Inc.
+104.28.213.124   # ID  AS13335   Cloudflare, Inc.
 104.28.213.127   # ID  AS13335   Cloudflare, Inc.
 104.28.213.128   # ID  AS13335   Cloudflare, Inc.
 104.28.213.155   # IN  AS13335   Cloudflare, Inc.
@@ -355654,6 +355668,7 @@
 104.28.213.232   # RU  AS13335   Cloudflare, Inc.
 104.28.213.233   # RU  AS13335   Cloudflare, Inc.
 104.28.213.234   # RU  AS13335   Cloudflare, Inc.
+104.28.213.253   # PT  AS13335   Cloudflare, Inc.
 104.28.214.4     # PT  AS13335   Cloudflare, Inc.
 104.28.214.13    # GB  AS13335   Cloudflare, Inc.
 104.28.214.24    # GB  AS13335   Cloudflare, Inc.
@@ -455114,6 +455129,7 @@
 138.59.226.103   # PY  AS270052  STARTELECOM S.A.
 138.59.226.105   # PY  AS270052  STARTELECOM S.A.
 138.59.226.107   # PY  AS270052  STARTELECOM S.A.
+138.59.226.108   # PY  AS270052  STARTELECOM S.A.
 138.59.226.110   # PY  AS270052  STARTELECOM S.A.
 138.59.226.111   # PY  AS270052  STARTELECOM S.A.
 138.59.226.112   # PY  AS270052  STARTELECOM S.A.
@@ -455129,6 +455145,7 @@
 138.59.226.132   # PY  AS270052  STARTELECOM S.A.
 138.59.226.134   # PY  AS270052  STARTELECOM S.A.
 138.59.226.135   # PY  AS270052  STARTELECOM S.A.
+138.59.226.136   # PY  AS270052  STARTELECOM S.A.
 138.59.226.138   # PY  AS270052  STARTELECOM S.A.
 138.59.226.141   # PY  AS270052  STARTELECOM S.A.
 138.59.226.142   # PY  AS270052  STARTELECOM S.A.
@@ -501982,6 +501999,7 @@
 152.32.225.11    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 152.32.225.25    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 152.32.225.35    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+152.32.225.48    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 152.32.225.99    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 152.32.225.105   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 152.32.225.108   # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
@@ -571227,6 +571245,7 @@
 167.99.157.52    # US  AS14061   DigitalOcean, LLC
 167.99.157.53    # US  AS14061   DigitalOcean, LLC
 167.99.157.54    # US  AS14061   DigitalOcean, LLC
+167.99.157.75    # US  AS14061   DigitalOcean, LLC
 167.99.157.82    # US  AS14061   DigitalOcean, LLC
 167.99.157.94    # US  AS14061   DigitalOcean, LLC
 167.99.157.116   # US  AS14061   DigitalOcean, LLC
@@ -636996,6 +637015,7 @@
 181.80.25.152    # AR  AS7303    Telecom Argentina S.A.
 181.80.25.166    # AR  AS7303    Telecom Argentina S.A.
 181.80.25.175    # AR  AS7303    Telecom Argentina S.A.
+181.80.25.176    # AR  AS7303    Telecom Argentina S.A.
 181.80.25.179    # AR  AS7303    Telecom Argentina S.A.
 181.80.44.58     # AR  AS7303    Telecom Argentina S.A.
 181.80.47.141    # AR  AS7303    Telecom Argentina S.A.
@@ -686461,6 +686481,7 @@
 190.112.185.108  # AR  AS52363   Jumpnet Soluciones de Internet S.R.L.
 190.112.185.109  # AR  AS52363   Jumpnet Soluciones de Internet S.R.L.
 190.112.185.121  # AR  AS52363   Jumpnet Soluciones de Internet S.R.L.
+190.112.185.136  # AR  AS52363   Jumpnet Soluciones de Internet S.R.L.
 190.112.185.137  # AR  AS52363   Jumpnet Soluciones de Internet S.R.L.
 190.112.185.138  # AR  AS52363   Jumpnet Soluciones de Internet S.R.L.
 190.112.185.139  # AR  AS52363   Jumpnet Soluciones de Internet S.R.L.
@@ -711829,6 +711850,7 @@
 196.251.121.28   # SC  -         -
 196.251.121.45   # SC  -         -
 196.251.121.46   # SC  -         -
+196.251.121.51   # SC  -         -
 196.251.121.70   # SC  -         -
 196.251.121.75   # SC  -         -
 196.251.121.98   # SC  -         -
@@ -746782,6 +746804,7 @@
 209.99.185.55    # US  -         -
 209.99.185.59    # US  -         -
 209.99.185.60    # US  -         -
+209.99.185.62    # US  -         -
 209.99.185.63    # US  -         -
 209.99.185.69    # US  -         -
 209.99.185.81    # US  -         -
@@ -762080,6 +762103,7 @@
 217.113.18.19    # AM  AS207810  "Virus Net" LLC
 217.113.18.22    # AM  AS207810  "Virus Net" LLC
 217.113.18.26    # AM  AS207810  "Virus Net" LLC
+217.113.18.27    # AM  AS207810  "Virus Net" LLC
 217.113.18.28    # AM  AS207810  "Virus Net" LLC
 217.113.18.29    # AM  AS207810  "Virus Net" LLC
 217.113.18.33    # AM  AS207810  "Virus Net" LLC
