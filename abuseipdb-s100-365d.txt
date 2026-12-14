@@ -1,10 +1,10 @@
 #
 # Aggregated Blocklist for AbuseIPDB: A list of the most reported IP addresses.
 #
-# Last updated:           2026-12-14 05:40:45 UTC
+# Last updated:           2026-12-14 06:19:18 UTC
 # Confidence level:       ~100%
 # Filename:               abuseipdb-s100-365d.ipv4
-# Number of ips:          776482
+# Number of ips:          776516
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -8307,6 +8307,7 @@
 4.148.240.60     # US  AS8075    Microsoft Corporation
 4.148.240.67     # US  AS8075    Microsoft Corporation
 4.148.240.126    # US  AS8075    Microsoft Corporation
+4.148.240.128    # US  AS8075    Microsoft Corporation
 4.148.240.138    # US  AS8075    Microsoft Corporation
 4.148.240.142    # US  AS8075    Microsoft Corporation
 4.148.240.172    # US  AS8075    Microsoft Corporation
@@ -165336,9 +165337,16 @@
 43.164.84.168    # SA  AS132203  Tencent Building, Kejizhongyi Avenue
 43.164.85.41     # SA  AS132203  Tencent Building, Kejizhongyi Avenue
 43.164.85.43     # SA  AS132203  Tencent Building, Kejizhongyi Avenue
+43.164.85.46     # SA  AS132203  Tencent Building, Kejizhongyi Avenue
 43.164.85.57     # SA  AS132203  Tencent Building, Kejizhongyi Avenue
 43.164.85.66     # SA  AS132203  Tencent Building, Kejizhongyi Avenue
+43.164.85.126    # SA  AS132203  Tencent Building, Kejizhongyi Avenue
+43.164.85.137    # SA  AS132203  Tencent Building, Kejizhongyi Avenue
+43.164.85.154    # SA  AS132203  Tencent Building, Kejizhongyi Avenue
 43.164.85.160    # SA  AS132203  Tencent Building, Kejizhongyi Avenue
+43.164.85.162    # SA  AS132203  Tencent Building, Kejizhongyi Avenue
+43.164.85.198    # SA  AS132203  Tencent Building, Kejizhongyi Avenue
+43.164.85.220    # SA  AS132203  Tencent Building, Kejizhongyi Avenue
 43.164.128.28    # KR  AS132203  Tencent Building, Kejizhongyi Avenue
 43.164.128.63    # KR  AS132203  Tencent Building, Kejizhongyi Avenue
 43.164.128.122   # KR  AS132203  Tencent Building, Kejizhongyi Avenue
@@ -260627,6 +260635,7 @@
 70.182.12.141    # US  AS22773   Cox Communications Inc.
 70.182.12.149    # US  AS22773   Cox Communications Inc.
 70.182.12.151    # US  AS22773   Cox Communications Inc.
+70.182.12.157    # US  AS22773   Cox Communications Inc.
 70.182.12.165    # US  AS22773   Cox Communications Inc.
 70.182.12.169    # US  AS22773   Cox Communications Inc.
 70.182.12.173    # US  AS22773   Cox Communications Inc.
@@ -260634,6 +260643,7 @@
 70.182.12.182    # US  AS22773   Cox Communications Inc.
 70.182.12.186    # US  AS22773   Cox Communications Inc.
 70.182.12.195    # US  AS22773   Cox Communications Inc.
+70.182.12.210    # US  AS22773   Cox Communications Inc.
 70.182.12.212    # US  AS22773   Cox Communications Inc.
 70.182.12.224    # US  AS22773   Cox Communications Inc.
 70.182.12.232    # US  AS22773   Cox Communications Inc.
@@ -284509,6 +284519,7 @@
 83.142.55.103    # US  AS26548   PureVoltage Hosting Inc.
 83.142.111.2     # UA  AS15713   LLC Global-City-Net
 83.142.111.4     # UA  AS15713   LLC Global-City-Net
+83.142.111.19    # UA  AS15713   LLC Global-City-Net
 83.142.111.20    # UA  AS15713   LLC Global-City-Net
 83.142.111.25    # UA  AS15713   LLC Global-City-Net
 83.142.111.26    # UA  AS15713   LLC Global-City-Net
@@ -284524,6 +284535,7 @@
 83.142.111.64    # UA  AS15713   LLC Global-City-Net
 83.142.111.68    # UA  AS15713   LLC Global-City-Net
 83.142.111.70    # UA  AS15713   LLC Global-City-Net
+83.142.111.78    # UA  AS15713   LLC Global-City-Net
 83.142.111.83    # UA  AS15713   LLC Global-City-Net
 83.142.111.86    # UA  AS15713   LLC Global-City-Net
 83.142.111.90    # UA  AS15713   LLC Global-City-Net
@@ -284548,6 +284560,8 @@
 83.142.111.148   # UA  AS15713   LLC Global-City-Net
 83.142.111.150   # UA  AS15713   LLC Global-City-Net
 83.142.111.154   # UA  AS15713   LLC Global-City-Net
+83.142.111.158   # UA  AS15713   LLC Global-City-Net
+83.142.111.164   # UA  AS15713   LLC Global-City-Net
 83.142.111.169   # UA  AS15713   LLC Global-City-Net
 83.142.111.170   # UA  AS15713   LLC Global-City-Net
 83.142.111.173   # UA  AS15713   LLC Global-City-Net
@@ -284567,6 +284581,7 @@
 83.142.111.208   # UA  AS15713   LLC Global-City-Net
 83.142.111.213   # UA  AS15713   LLC Global-City-Net
 83.142.111.214   # UA  AS15713   LLC Global-City-Net
+83.142.111.219   # UA  AS15713   LLC Global-City-Net
 83.142.111.220   # UA  AS15713   LLC Global-City-Net
 83.142.111.223   # UA  AS15713   LLC Global-City-Net
 83.142.111.225   # UA  AS15713   LLC Global-City-Net
@@ -336854,6 +336869,7 @@
 103.14.32.224    # DE  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 103.14.33.96     # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 103.14.33.129    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+103.14.33.145    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 103.14.33.170    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 103.14.33.174    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 103.14.33.177    # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
@@ -377557,6 +377573,7 @@
 110.179.80.68    # CN  AS4134    CHINANET-BACKBONE
 110.179.80.69    # CN  AS4134    CHINANET-BACKBONE
 110.179.80.70    # CN  AS4134    CHINANET-BACKBONE
+110.179.80.71    # CN  AS4134    CHINANET-BACKBONE
 110.179.80.72    # CN  AS4134    CHINANET-BACKBONE
 110.179.80.73    # CN  AS4134    CHINANET-BACKBONE
 110.179.80.74    # CN  AS4134    CHINANET-BACKBONE
@@ -480107,14 +480124,24 @@
 143.244.54.28    # RO  AS212238  Datacamp Limited
 143.244.54.30    # RO  AS212238  Datacamp Limited
 143.244.55.21    # RO  AS212238  Datacamp Limited
+143.244.55.26    # RO  AS212238  Datacamp Limited
+143.244.55.37    # RO  AS212238  Datacamp Limited
+143.244.55.46    # RO  AS212238  Datacamp Limited
+143.244.55.62    # RO  AS212238  Datacamp Limited
+143.244.55.68    # RO  AS212238  Datacamp Limited
 143.244.55.77    # RO  AS212238  Datacamp Limited
+143.244.55.80    # RO  AS212238  Datacamp Limited
 143.244.55.93    # RO  AS212238  Datacamp Limited
+143.244.55.105   # RO  AS212238  Datacamp Limited
+143.244.55.113   # RO  AS212238  Datacamp Limited
 143.244.55.139   # RO  AS212238  Datacamp Limited
+143.244.55.141   # RO  AS212238  Datacamp Limited
 143.244.55.153   # RO  AS212238  Datacamp Limited
 143.244.55.162   # RO  AS212238  Datacamp Limited
 143.244.55.176   # RO  AS212238  Datacamp Limited
 143.244.55.198   # RO  AS212238  Datacamp Limited
 143.244.55.205   # RO  AS212238  Datacamp Limited
+143.244.55.231   # RO  AS212238  Datacamp Limited
 143.244.55.251   # RO  AS212238  Datacamp Limited
 143.244.57.82    # FR  AS60068   Datacamp Limited
 143.244.57.84    # FR  AS60068   Datacamp Limited
@@ -638042,6 +638069,7 @@
 181.46.185.119   # AR  AS27747   Telecentro S.A.
 181.46.185.120   # AR  AS27747   Telecentro S.A.
 181.46.185.124   # AR  AS27747   Telecentro S.A.
+181.46.185.125   # AR  AS27747   Telecentro S.A.
 181.46.185.127   # AR  AS27747   Telecentro S.A.
 181.46.185.128   # AR  AS27747   Telecentro S.A.
 181.46.185.129   # AR  AS27747   Telecentro S.A.
@@ -650198,6 +650226,7 @@
 185.14.4.78      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.88      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.90      # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.104     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.107     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.113     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.115     # RU  AS62040   Innovative Telecommunications LLC
@@ -650209,11 +650238,14 @@
 185.14.4.166     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.170     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.172     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.181     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.183     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.186     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.193     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.194     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.198     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.199     # RU  AS62040   Innovative Telecommunications LLC
+185.14.4.206     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.207     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.211     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.212     # RU  AS62040   Innovative Telecommunications LLC
@@ -723259,6 +723291,7 @@
 201.131.126.24   # MX  AS33182   HostDime.com, Inc.
 201.131.126.211  # MX  AS33182   HostDime.com, Inc.
 201.131.131.234  # MX  AS28383   Instituto Jalisciense de Tecnologias de la Informacion A.C.
+201.131.135.24   # MX  AS28383   Instituto Jalisciense de Tecnologias de la Informacion A.C.
 201.131.135.52   # MX  AS28383   Instituto Jalisciense de Tecnologias de la Informacion A.C.
 201.131.135.53   # MX  AS28383   Instituto Jalisciense de Tecnologias de la Informacion A.C.
 201.131.135.70   # MX  AS28383   Instituto Jalisciense de Tecnologias de la Informacion A.C.
@@ -763537,6 +763570,7 @@
 217.60.184.25    # BR  AS266539  LINQ TELECOMUNICACOES
 217.60.184.27    # BR  AS266539  LINQ TELECOMUNICACOES
 217.60.184.43    # BR  AS266539  LINQ TELECOMUNICACOES
+217.60.184.48    # BR  AS266539  LINQ TELECOMUNICACOES
 217.60.184.50    # BR  AS266539  LINQ TELECOMUNICACOES
 217.60.184.52    # BR  AS266539  LINQ TELECOMUNICACOES
 217.60.184.56    # BR  AS266539  LINQ TELECOMUNICACOES
