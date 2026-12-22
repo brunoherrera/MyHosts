@@ -1,10 +1,10 @@
 #
 # Aggregated Blocklist for AbuseIPDB: A list of the most reported IP addresses.
 #
-# Last updated:           2026-12-22 05:34:16 UTC
+# Last updated:           2026-12-22 06:40:29 UTC
 # Confidence level:       ~100%
 # Filename:               abuseipdb-s100-365d.ipv4
-# Number of ips:          787520
+# Number of ips:          787641
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -4844,6 +4844,7 @@
 2.135.53.50      # KZ  AS9198    JSC Kazakhtelecom
 2.135.54.171     # KZ  AS9198    JSC Kazakhtelecom
 2.135.56.110     # KZ  AS9198    JSC Kazakhtelecom
+2.135.80.27      # KZ  AS9198    JSC Kazakhtelecom
 2.135.83.101     # KZ  AS9198    JSC Kazakhtelecom
 2.135.111.171    # KZ  AS9198    JSC Kazakhtelecom
 2.135.118.149    # KZ  AS9198    JSC Kazakhtelecom
@@ -10130,6 +10131,7 @@
 4.236.173.170    # US  AS8075    Microsoft Corporation
 4.236.200.58     # US  AS8075    Microsoft Corporation
 4.237.73.178     # AU  AS8075    Microsoft Corporation
+4.238.149.119    # BR  AS8075    Microsoft Corporation
 4.239.49.203     # CA  AS8075    Microsoft Corporation
 4.239.119.248    # CA  AS8075    Microsoft Corporation
 4.239.196.57     # CA  AS8075    Microsoft Corporation
@@ -11911,6 +11913,7 @@
 5.79.83.87       # NL  AS60781   LeaseWeb Netherlands B.V.
 5.79.108.170     # NL  AS60781   LeaseWeb Netherlands B.V.
 5.79.129.206     # RU  AS8369    Intersvyaz-2 JSC
+5.79.153.52      # RU  AS8369    Intersvyaz-2 JSC
 5.79.158.84      # RU  AS8369    Intersvyaz-2 JSC
 5.79.164.32      # RU  AS8369    Intersvyaz-2 JSC
 5.79.164.65      # RU  AS8369    Intersvyaz-2 JSC
@@ -14595,6 +14598,7 @@
 5.252.22.7       # DE  AS209847  WorkTitans B.V.
 5.252.22.11      # DE  AS209847  WorkTitans B.V.
 5.252.22.22      # DE  AS209847  WorkTitans B.V.
+5.252.26.84      # TH  AS199524  G-Core Labs S.A.
 5.252.26.87      # TH  AS199524  G-Core Labs S.A.
 5.252.26.117     # TH  AS199524  G-Core Labs S.A.
 5.252.26.125     # TH  AS199524  G-Core Labs S.A.
@@ -23830,6 +23834,7 @@
 13.222.198.244   # US  AS14618   Amazon.com, Inc.
 13.222.199.3     # US  AS14618   Amazon.com, Inc.
 13.222.199.138   # US  AS14618   Amazon.com, Inc.
+13.222.200.161   # US  AS14618   Amazon.com, Inc.
 13.222.206.209   # US  AS14618   Amazon.com, Inc.
 13.222.209.60    # US  AS14618   Amazon.com, Inc.
 13.222.209.69    # US  AS14618   Amazon.com, Inc.
@@ -26661,6 +26666,7 @@
 14.153.230.195   # CN  AS4134    CHINANET-BACKBONE
 14.153.233.109   # CN  AS4134    CHINANET-BACKBONE
 14.153.235.19    # CN  AS4134    CHINANET-BACKBONE
+14.153.235.40    # CN  AS4134    CHINANET-BACKBONE
 14.153.235.66    # CN  AS4134    CHINANET-BACKBONE
 14.153.235.75    # CN  AS4134    CHINANET-BACKBONE
 14.153.235.77    # CN  AS4134    CHINANET-BACKBONE
@@ -28569,6 +28575,7 @@
 14.248.82.151    # VN  AS45899   VNPT Corp
 14.248.82.157    # VN  AS45899   VNPT Corp
 14.248.82.171    # VN  AS45899   VNPT Corp
+14.248.82.215    # VN  AS45899   VNPT Corp
 14.248.83.33     # VN  AS45899   VNPT Corp
 14.248.84.255    # VN  AS45899   VNPT Corp
 14.248.85.251    # VN  AS45899   VNPT Corp
@@ -29815,6 +29822,7 @@
 16.192.94.62     # SE  -         -
 16.192.126.108   # SE  -         -
 16.192.127.147   # SE  -         -
+16.192.141.243   # SE  -         -
 16.192.148.238   # SE  -         -
 16.192.149.64    # SE  -         -
 16.192.153.58    # SE  -         -
@@ -30978,6 +30986,7 @@
 18.184.129.59    # DE  AS16509   Amazon.com, Inc.
 18.184.243.206   # DE  AS16509   Amazon.com, Inc.
 18.185.4.126     # DE  AS16509   Amazon.com, Inc.
+18.185.70.170    # DE  AS16509   Amazon.com, Inc.
 18.185.107.15    # DE  AS16509   Amazon.com, Inc.
 18.185.110.190   # DE  AS16509   Amazon.com, Inc.
 18.185.113.41    # DE  AS16509   Amazon.com, Inc.
@@ -136448,6 +136457,7 @@
 35.229.57.51     # US  AS396982  Google LLC
 35.229.60.206    # US  AS396982  Google LLC
 35.229.60.207    # US  AS396982  Google LLC
+35.229.61.75     # US  AS396982  Google LLC
 35.229.61.155    # US  AS396982  Google LLC
 35.229.61.193    # US  AS396982  Google LLC
 35.229.62.203    # US  AS396982  Google LLC
@@ -145248,6 +145258,7 @@
 36.73.24.98      # ID  AS7713    PT Telekomunikasi Indonesia
 36.73.24.241     # ID  AS7713    PT Telekomunikasi Indonesia
 36.73.29.158     # ID  AS7713    PT Telekomunikasi Indonesia
+36.73.30.230     # ID  AS7713    PT Telekomunikasi Indonesia
 36.73.31.106     # ID  AS7713    PT Telekomunikasi Indonesia
 36.73.34.236     # ID  AS7713    PT Telekomunikasi Indonesia
 36.73.61.86      # ID  AS7713    PT Telekomunikasi Indonesia
@@ -149897,6 +149908,7 @@
 37.65.32.233     # FR  AS15557   Societe Francaise Du Radiotelephone - SFR SA
 37.65.38.162     # FR  AS15557   Societe Francaise Du Radiotelephone - SFR SA
 37.65.40.221     # FR  AS15557   Societe Francaise Du Radiotelephone - SFR SA
+37.65.41.181     # FR  AS15557   Societe Francaise Du Radiotelephone - SFR SA
 37.65.42.80      # FR  AS15557   Societe Francaise Du Radiotelephone - SFR SA
 37.65.42.107     # FR  AS15557   Societe Francaise Du Radiotelephone - SFR SA
 37.65.45.214     # FR  AS15557   Societe Francaise Du Radiotelephone - SFR SA
@@ -150614,6 +150626,7 @@
 37.120.142.165   # ES  AS9009    M247 Europe SRL
 37.120.144.165   # HU  AS9009    M247 Europe SRL
 37.120.146.146   # DE  AS9009    M247 Europe SRL
+37.120.148.141   # ES  AS9009    M247 Europe SRL
 37.120.153.42    # SE  AS9009    M247 Europe SRL
 37.120.155.179   # AT  AS9009    M247 Europe SRL
 37.120.162.199   # DE  AS197540  netcup GmbH
@@ -154616,6 +154629,7 @@
 38.89.150.102    # CA  AS174     Cogent Communications, LLC
 38.91.57.146     # US  AS32181   GigeNET
 38.91.100.33     # US  AS63023   GTHost
+38.91.100.69     # US  AS63023   GTHost
 38.91.100.130    # US  AS63023   GTHost
 38.91.101.54     # US  AS63023   GTHost
 38.91.101.97     # US  AS63023   GTHost
@@ -157634,6 +157648,7 @@
 39.77.8.155      # CN  AS4837    CHINA UNICOM China169 Backbone
 39.77.9.89       # CN  AS4837    CHINA UNICOM China169 Backbone
 39.77.28.197     # CN  AS4837    CHINA UNICOM China169 Backbone
+39.77.88.173     # CN  AS4837    CHINA UNICOM China169 Backbone
 39.77.91.77      # CN  AS4837    CHINA UNICOM China169 Backbone
 39.77.106.240    # CN  AS4837    CHINA UNICOM China169 Backbone
 39.77.131.203    # CN  AS4837    CHINA UNICOM China169 Backbone
@@ -158372,6 +158387,7 @@
 39.112.249.86    # KR  AS9318    SK Broadband Co Ltd
 39.113.77.91     # KR  AS9318    SK Broadband Co Ltd
 39.113.77.97     # KR  AS9318    SK Broadband Co Ltd
+39.113.226.70    # KR  AS9318    SK Broadband Co Ltd
 39.114.14.2      # KR  AS9318    SK Broadband Co Ltd
 39.114.167.156   # KR  AS9318    SK Broadband Co Ltd
 39.114.167.228   # KR  AS9318    SK Broadband Co Ltd
@@ -165123,7 +165139,10 @@
 43.106.64.48     # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 43.106.64.78     # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 43.106.64.110    # SG  AS45102   Alibaba (US) Technology Co., Ltd.
+43.106.64.122    # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 43.106.64.136    # SG  AS45102   Alibaba (US) Technology Co., Ltd.
+43.106.64.141    # SG  AS45102   Alibaba (US) Technology Co., Ltd.
+43.106.64.143    # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 43.106.64.145    # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 43.106.64.156    # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 43.106.64.185    # SG  AS45102   Alibaba (US) Technology Co., Ltd.
@@ -174029,6 +174048,7 @@
 44.242.250.20    # US  AS16509   Amazon.com, Inc.
 44.242.250.99    # US  AS16509   Amazon.com, Inc.
 44.242.251.3     # US  AS16509   Amazon.com, Inc.
+44.242.251.80    # US  AS16509   Amazon.com, Inc.
 44.242.252.65    # US  AS16509   Amazon.com, Inc.
 44.242.254.33    # US  AS16509   Amazon.com, Inc.
 44.243.1.207     # US  AS16509   Amazon.com, Inc.
@@ -178793,6 +178813,7 @@
 45.66.217.236    # JP  AS3258    xTom Japan Corporation
 45.66.218.49     # JP  AS3258    xTom Japan Corporation
 45.66.218.181    # JP  AS3258    xTom Japan Corporation
+45.66.219.157    # JP  AS3258    xTom Japan Corporation
 45.66.219.162    # JP  AS3258    xTom Japan Corporation
 45.66.228.7      # DE  AS215439  PLAY2GO INTERNATIONAL LIMITED
 45.66.228.24     # DE  AS215439  PLAY2GO INTERNATIONAL LIMITED
@@ -198730,6 +198751,7 @@
 45.235.36.109    # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
 45.235.38.64     # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
 45.235.38.68     # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
+45.235.38.77     # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
 45.235.38.78     # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
 45.235.38.82     # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
 45.235.38.85     # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
@@ -198744,6 +198766,7 @@
 45.235.38.120    # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
 45.235.38.121    # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
 45.235.38.128    # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
+45.235.38.129    # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
 45.235.38.130    # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
 45.235.38.131    # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
 45.235.38.132    # CL  AS266779  ANMAX TELECOMUNICACIONES MAXIMILIANO BIONDI EIRL
@@ -198920,6 +198943,7 @@
 45.236.44.109    # PE  AS27843   WIN EMPRESAS S.A.C.
 45.236.68.199    # BR  AS61832   DB3 SERVICOS DE TELECOMUNICACOES S.A
 45.236.75.6      # BR  AS271478  Interlink Solucoes Em Telecomunicacoes Ltda - ME
+45.236.77.130    # BR  AS268226  CLARANET TECHNOLOGY S.A.
 45.236.85.34     # BR  AS268227  PROTEK INFORMATICA EIRELI ME
 45.236.85.111    # BR  AS268227  PROTEK INFORMATICA EIRELI ME
 45.236.85.114    # BR  AS268227  PROTEK INFORMATICA EIRELI ME
@@ -204038,6 +204062,7 @@
 46.172.213.161   # RU  AS48330   Sinev Maksim Viktorovich
 46.172.216.248   # RU  AS48330   Sinev Maksim Viktorovich
 46.172.217.6     # RU  AS48330   Sinev Maksim Viktorovich
+46.172.218.64    # RU  AS48330   Sinev Maksim Viktorovich
 46.172.223.156   # RU  AS48330   Sinev Maksim Viktorovich
 46.172.224.16    # AD  AS6752    Andorra Telecom
 46.172.226.172   # AD  AS6752    Andorra Telecom
@@ -210067,6 +210092,7 @@
 47.97.27.33      # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 47.97.32.165     # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 47.97.38.226     # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
+47.97.39.116     # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 47.97.40.12      # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 47.97.41.52      # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 47.97.47.225     # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
@@ -221064,6 +221090,7 @@
 50.117.36.90     # US  AS834     IPXO LLC
 50.117.36.96     # US  AS834     IPXO LLC
 50.117.36.116    # US  AS834     IPXO LLC
+50.117.36.159    # US  AS834     IPXO LLC
 50.117.36.196    # US  AS834     IPXO LLC
 50.117.36.207    # US  AS834     IPXO LLC
 50.117.36.209    # US  AS834     IPXO LLC
@@ -230256,6 +230283,7 @@
 58.11.0.103      # TH  AS17552   True Online
 58.11.2.185      # TH  AS17552   True Online
 58.11.20.208     # TH  AS17552   True Online
+58.11.21.86      # TH  AS17552   True Online
 58.11.27.246     # TH  AS17552   True Online
 58.11.39.172     # TH  AS17552   True Online
 58.11.42.30      # TH  AS17552   True Online
@@ -232922,6 +232950,7 @@
 59.29.45.73      # KR  AS4766    Korea Telecom
 59.29.50.64      # KR  AS4766    Korea Telecom
 59.29.75.107     # KR  AS4766    Korea Telecom
+59.29.88.27      # KR  AS4766    Korea Telecom
 59.29.107.170    # KR  AS4766    Korea Telecom
 59.29.115.141    # KR  AS4766    Korea Telecom
 59.29.125.69     # KR  AS4766    Korea Telecom
@@ -236755,6 +236784,7 @@
 61.93.157.15     # HK  AS9269    Hong Kong Broadband Network Ltd.
 61.93.194.118    # HK  AS9269    Hong Kong Broadband Network Ltd.
 61.93.224.186    # HK  AS9269    Hong Kong Broadband Network Ltd.
+61.95.128.186    # IN  AS9498    BHARTI Airtel Ltd.
 61.95.140.115    # IN  AS9498    BHARTI Airtel Ltd.
 61.95.192.14     # IN  AS9498    BHARTI Airtel Ltd.
 61.95.192.18     # IN  AS9498    BHARTI Airtel Ltd.
@@ -238570,6 +238600,7 @@
 62.67.10.15      # DE  AS3356    Level 3 Parent, LLC
 62.67.70.113     # DE  AS3356    Level 3 Parent, LLC
 62.68.157.255    # RU  AS51645   JSC "ER-Telecom Holding"
+62.69.64.131     # GB  AS5587    Itility Limited
 62.72.1.133      # US  AS47583   Hostinger International Limited
 62.72.3.210      # US  AS47583   Hostinger International Limited
 62.72.4.106      # US  AS47583   Hostinger International Limited
@@ -256799,6 +256830,7 @@
 67.205.182.247   # US  AS14061   DigitalOcean, LLC
 67.205.182.249   # US  AS14061   DigitalOcean, LLC
 67.205.183.4     # US  AS14061   DigitalOcean, LLC
+67.205.183.13    # US  AS14061   DigitalOcean, LLC
 67.205.183.15    # US  AS14061   DigitalOcean, LLC
 67.205.183.16    # US  AS14061   DigitalOcean, LLC
 67.205.183.20    # US  AS14061   DigitalOcean, LLC
@@ -257107,6 +257139,7 @@
 67.207.94.208    # US  AS14061   DigitalOcean, LLC
 67.207.94.216    # US  AS14061   DigitalOcean, LLC
 67.207.95.0      # US  AS14061   DigitalOcean, LLC
+67.207.95.6      # US  AS14061   DigitalOcean, LLC
 67.207.95.7      # US  AS14061   DigitalOcean, LLC
 67.207.95.13     # US  AS14061   DigitalOcean, LLC
 67.207.95.27     # US  AS14061   DigitalOcean, LLC
@@ -265044,6 +265077,7 @@
 70.167.235.85    # US  AS22773   Cox Communications Inc.
 70.167.235.92    # US  AS22773   Cox Communications Inc.
 70.167.235.96    # US  AS22773   Cox Communications Inc.
+70.167.235.97    # US  AS22773   Cox Communications Inc.
 70.167.235.102   # US  AS22773   Cox Communications Inc.
 70.167.235.103   # US  AS22773   Cox Communications Inc.
 70.167.235.105   # US  AS22773   Cox Communications Inc.
@@ -266798,6 +266832,7 @@
 72.56.108.236    # NL  -         -
 72.56.111.121    # NL  -         -
 72.56.111.180    # NL  -         -
+72.56.111.248    # NL  -         -
 72.56.113.97     # NL  -         -
 72.56.114.167    # NL  -         -
 72.56.116.66     # NL  -         -
@@ -270712,6 +270747,7 @@
 74.50.123.191    # US  AS29802   HIVELOCITY, Inc.
 74.50.126.214    # US  AS29802   HIVELOCITY, Inc.
 74.50.135.124    # US  AS21782   Plateau Telecommunications Incorporated
+74.50.135.167    # US  AS21782   Plateau Telecommunications Incorporated
 74.50.141.131    # US  AS21782   Plateau Telecommunications Incorporated
 74.50.143.141    # US  AS21782   Plateau Telecommunications Incorporated
 74.50.211.178    # MM  AS132167  Nine Communications Company Limited
@@ -270888,6 +270924,7 @@
 74.87.117.147    # US  AS10796   Charter Communications Inc
 74.87.117.149    # US  AS10796   Charter Communications Inc
 74.87.117.150    # US  AS10796   Charter Communications Inc
+74.87.123.147    # US  AS10796   Charter Communications Inc
 74.87.223.163    # US  AS11955   Charter Communications Inc
 74.88.7.20       # US  AS6128    Cablevision Systems Corp.
 74.88.85.9       # US  AS6128    Cablevision Systems Corp.
@@ -283590,6 +283627,7 @@
 81.10.57.150     # EG  AS8452    TE-AS
 81.10.59.26      # EG  AS8452    TE-AS
 81.10.62.220     # EG  AS8452    TE-AS
+81.10.63.116     # EG  AS8452    TE-AS
 81.10.66.217     # EG  AS8452    TE-AS
 81.10.79.66      # EG  AS8452    TE-AS
 81.10.79.105     # EG  AS8452    TE-AS
@@ -285368,6 +285406,7 @@
 81.215.71.127    # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 81.215.76.110    # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 81.215.105.246   # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
+81.215.108.115   # TR  AS47331   TTNet A.S.
 81.215.137.174   # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 81.215.151.36    # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 81.215.154.150   # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
@@ -288936,6 +288975,7 @@
 83.40.62.134     # ES  AS3352    TELEFONICA DE ESPANA S.A.U.
 83.41.138.192    # ES  AS3352    TELEFONICA DE ESPANA S.A.U.
 83.42.75.221     # ES  AS3352    TELEFONICA DE ESPANA S.A.U.
+83.42.79.231     # ES  AS3352    TELEFONICA DE ESPANA S.A.U.
 83.42.130.86     # ES  AS3352    TELEFONICA DE ESPANA S.A.U.
 83.42.134.26     # ES  AS3352    TELEFONICA DE ESPANA S.A.U.
 83.42.171.2      # ES  AS3352    TELEFONICA DE ESPANA S.A.U.
@@ -289338,6 +289378,7 @@
 83.142.111.132   # UA  AS15713   LLC Global-City-Net
 83.142.111.138   # UA  AS15713   LLC Global-City-Net
 83.142.111.140   # UA  AS15713   LLC Global-City-Net
+83.142.111.145   # UA  AS15713   LLC Global-City-Net
 83.142.111.147   # UA  AS15713   LLC Global-City-Net
 83.142.111.148   # UA  AS15713   LLC Global-City-Net
 83.142.111.150   # UA  AS15713   LLC Global-City-Net
@@ -289356,6 +289397,7 @@
 83.142.111.187   # UA  AS15713   LLC Global-City-Net
 83.142.111.189   # UA  AS15713   LLC Global-City-Net
 83.142.111.192   # UA  AS15713   LLC Global-City-Net
+83.142.111.193   # UA  AS15713   LLC Global-City-Net
 83.142.111.196   # UA  AS15713   LLC Global-City-Net
 83.142.111.197   # UA  AS15713   LLC Global-City-Net
 83.142.111.198   # UA  AS15713   LLC Global-City-Net
@@ -289363,6 +289405,7 @@
 83.142.111.201   # UA  AS15713   LLC Global-City-Net
 83.142.111.206   # UA  AS15713   LLC Global-City-Net
 83.142.111.208   # UA  AS15713   LLC Global-City-Net
+83.142.111.210   # UA  AS15713   LLC Global-City-Net
 83.142.111.213   # UA  AS15713   LLC Global-City-Net
 83.142.111.214   # UA  AS15713   LLC Global-City-Net
 83.142.111.219   # UA  AS15713   LLC Global-City-Net
@@ -303898,6 +303941,7 @@
 88.230.142.55    # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 88.230.149.242   # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 88.230.151.199   # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
+88.230.151.255   # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 88.230.153.182   # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 88.230.154.122   # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 88.230.157.38    # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
@@ -307573,6 +307617,7 @@
 89.216.87.109    # RS  AS31042   Serbia BroadBand-Srpske Kablovske mreze d.o.o.
 89.216.92.113    # RS  AS31042   Serbia BroadBand-Srpske Kablovske mreze d.o.o.
 89.216.100.45    # RS  AS31042   Serbia BroadBand-Srpske Kablovske mreze d.o.o.
+89.216.114.75    # RS  AS31042   Serbia BroadBand-Srpske Kablovske mreze d.o.o.
 89.216.115.87    # RS  AS31042   Serbia BroadBand-Srpske Kablovske mreze d.o.o.
 89.216.134.245   # RS  AS31042   Serbia BroadBand-Srpske Kablovske mreze d.o.o.
 89.217.88.177    # CH  AS6730    Sunrise GmbH
@@ -343969,6 +344014,7 @@
 103.54.58.157    # US  AS36007   Kamatera, Inc.
 103.54.59.173    # CA  AS54913   Kamatera, Inc.
 103.54.59.189    # CA  AS54913   Kamatera, Inc.
+103.54.78.49     # TO  AS132831  TokoWireless Limited
 103.54.80.147    # ID  AS45305   Lintas Data Prima, PT
 103.54.80.186    # ID  AS45305   Lintas Data Prima, PT
 103.54.94.222    # ID  AS133823  PT Infokom Elektrindo
@@ -349966,6 +350012,7 @@
 103.135.254.17   # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.18   # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.19   # BD  AS132298  Antaranga Dot Com Ltd
+103.135.254.22   # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.32   # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.33   # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.34   # BD  AS132298  Antaranga Dot Com Ltd
@@ -349987,6 +350034,7 @@
 103.135.254.72   # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.73   # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.81   # BD  AS132298  Antaranga Dot Com Ltd
+103.135.254.109  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.120  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.121  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.122  # BD  AS132298  Antaranga Dot Com Ltd
@@ -350001,6 +350049,7 @@
 103.135.254.143  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.144  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.147  # BD  AS132298  Antaranga Dot Com Ltd
+103.135.254.148  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.149  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.150  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.162  # BD  AS132298  Antaranga Dot Com Ltd
@@ -350028,11 +350077,13 @@
 103.135.254.225  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.228  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.229  # BD  AS132298  Antaranga Dot Com Ltd
+103.135.254.230  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.231  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.232  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.234  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.235  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.236  # BD  AS132298  Antaranga Dot Com Ltd
+103.135.254.237  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.239  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.241  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.242  # BD  AS132298  Antaranga Dot Com Ltd
@@ -350041,6 +350092,7 @@
 103.135.254.245  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.248  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.249  # BD  AS132298  Antaranga Dot Com Ltd
+103.135.254.250  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.252  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.253  # BD  AS132298  Antaranga Dot Com Ltd
 103.135.254.254  # BD  AS132298  Antaranga Dot Com Ltd
@@ -355176,6 +355228,7 @@
 103.182.117.47   # IN  AS150008  Pioneer Elabs Ltd.
 103.182.117.230  # IN  AS150008  Pioneer Elabs Ltd.
 103.182.132.154  # IN  AS149526  GITELENET PRIVATE LIMITED
+103.182.132.174  # IN  AS149526  GITELENET PRIVATE LIMITED
 103.182.139.128  # ID  AS149411  PT Praweda Sarana Informatika
 103.182.164.133  # IN  AS149531  SNETTA PVT LTD
 103.182.166.19   # IN  AS138754  Kerala Vision Broad Band Private Limited
@@ -361868,6 +361921,7 @@
 104.28.198.248   # RU  AS13335   Cloudflare, Inc.
 104.28.199.92    # BR  AS13335   Cloudflare, Inc.
 104.28.199.93    # BR  AS13335   Cloudflare, Inc.
+104.28.199.110   # AR  AS13335   Cloudflare, Inc.
 104.28.199.132   # MX  AS13335   Cloudflare, Inc.
 104.28.199.133   # MX  AS13335   Cloudflare, Inc.
 104.28.199.134   # MX  AS13335   Cloudflare, Inc.
@@ -361879,6 +361933,7 @@
 104.28.199.228   # SA  AS13335   Cloudflare, Inc.
 104.28.199.229   # SA  AS13335   Cloudflare, Inc.
 104.28.199.231   # SA  AS13335   Cloudflare, Inc.
+104.28.199.252   # GB  AS13335   Cloudflare, Inc.
 104.28.199.254   # GB  AS13335   Cloudflare, Inc.
 104.28.200.36    # IE  AS13335   Cloudflare, Inc.
 104.28.200.40    # IE  AS13335   Cloudflare, Inc.
@@ -369919,6 +369974,7 @@
 104.248.147.118  # SG  AS14061   DigitalOcean, LLC
 104.248.147.178  # SG  AS14061   DigitalOcean, LLC
 104.248.147.197  # SG  AS14061   DigitalOcean, LLC
+104.248.147.230  # SG  AS14061   DigitalOcean, LLC
 104.248.147.241  # SG  AS14061   DigitalOcean, LLC
 104.248.148.10   # SG  AS14061   DigitalOcean, LLC
 104.248.148.13   # SG  AS14061   DigitalOcean, LLC
@@ -378654,6 +378710,7 @@
 109.63.165.62    # RU  AS12714   PJSC MegaFon
 109.63.166.42    # RU  AS12714   PJSC MegaFon
 109.63.166.137   # RU  AS12714   PJSC MegaFon
+109.63.166.188   # RU  AS12714   PJSC MegaFon
 109.63.166.229   # RU  AS12714   PJSC MegaFon
 109.63.166.230   # RU  AS12714   PJSC MegaFon
 109.63.167.205   # RU  AS12714   PJSC MegaFon
@@ -389241,6 +389298,7 @@
 112.175.184.35   # KR  AS4766    Korea Telecom
 112.176.164.13   # KR  AS4766    Korea Telecom
 112.176.175.44   # KR  AS4766    Korea Telecom
+112.179.207.129  # KR  AS4766    Korea Telecom
 112.184.4.156    # KR  AS4766    Korea Telecom
 112.184.9.248    # KR  AS4766    Korea Telecom
 112.184.11.161   # KR  AS4766    Korea Telecom
@@ -391087,6 +391145,7 @@
 113.80.109.197   # CN  AS4134    CHINANET-BACKBONE
 113.80.122.105   # CN  AS4134    CHINANET-BACKBONE
 113.80.127.0     # CN  AS4134    CHINANET-BACKBONE
+113.80.128.12    # CN  AS4134    CHINANET-BACKBONE
 113.80.136.88    # CN  AS4134    CHINANET-BACKBONE
 113.80.140.152   # CN  AS4134    CHINANET-BACKBONE
 113.80.146.48    # CN  AS4134    CHINANET-BACKBONE
@@ -397329,6 +397388,7 @@
 115.148.204.112  # CN  AS4134    CHINANET-BACKBONE
 115.148.204.134  # CN  AS4134    CHINANET-BACKBONE
 115.148.206.45   # CN  AS4134    CHINANET-BACKBONE
+115.148.206.112  # CN  AS4134    CHINANET-BACKBONE
 115.148.206.113  # CN  AS4134    CHINANET-BACKBONE
 115.148.212.40   # CN  AS4134    CHINANET-BACKBONE
 115.148.213.241  # CN  AS4134    CHINANET-BACKBONE
@@ -421596,6 +421656,7 @@
 122.187.230.12   # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.13   # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.20   # IN  AS9498    BHARTI Airtel Ltd.
+122.187.230.27   # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.34   # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.38   # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.41   # IN  AS9498    BHARTI Airtel Ltd.
@@ -421604,6 +421665,7 @@
 122.187.230.66   # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.68   # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.73   # IN  AS9498    BHARTI Airtel Ltd.
+122.187.230.76   # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.81   # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.82   # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.83   # IN  AS9498    BHARTI Airtel Ltd.
@@ -421641,6 +421703,7 @@
 122.187.230.201  # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.213  # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.215  # IN  AS9498    BHARTI Airtel Ltd.
+122.187.230.218  # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.221  # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.222  # IN  AS9498    BHARTI Airtel Ltd.
 122.187.230.227  # IN  AS9498    BHARTI Airtel Ltd.
@@ -426200,6 +426263,7 @@
 124.43.23.66     # LK  AS9329    Sri Lanka Telecom Internet
 124.43.23.89     # LK  AS9329    Sri Lanka Telecom Internet
 124.43.23.152    # LK  AS9329    Sri Lanka Telecom Internet
+124.43.23.153    # LK  AS9329    Sri Lanka Telecom Internet
 124.43.23.187    # LK  AS9329    Sri Lanka Telecom Internet
 124.43.23.207    # LK  AS9329    Sri Lanka Telecom Internet
 124.43.23.229    # LK  AS9329    Sri Lanka Telecom Internet
@@ -431316,6 +431380,7 @@
 128.85.54.31     # US  AS8075    Microsoft Corporation
 128.85.69.112    # US  AS8075    Microsoft Corporation
 128.85.147.117   # US  AS8075    Microsoft Corporation
+128.85.147.119   # US  AS8075    Microsoft Corporation
 128.90.43.14     # CA  AS40861   Paradise Networks LLC
 128.90.43.16     # CA  AS40861   Paradise Networks LLC
 128.90.43.24     # CA  AS40861   Paradise Networks LLC
@@ -438676,6 +438741,7 @@
 134.33.97.170    # US  AS8075    Microsoft Corporation
 134.33.97.181    # US  AS8075    Microsoft Corporation
 134.33.97.182    # US  AS8075    Microsoft Corporation
+134.33.97.212    # US  AS8075    Microsoft Corporation
 134.33.149.195   # US  AS8075    Microsoft Corporation
 134.33.241.39    # US  AS8075    Microsoft Corporation
 134.41.19.2      # CA  AS855     Bell Canada
@@ -454415,6 +454481,7 @@
 136.108.53.13    # US  AS396982  Google LLC
 136.108.53.31    # US  AS396982  Google LLC
 136.108.53.209   # US  AS396982  Google LLC
+136.108.53.210   # US  AS396982  Google LLC
 136.108.53.219   # US  AS396982  Google LLC
 136.108.54.37    # US  AS396982  Google LLC
 136.108.54.95    # US  AS396982  Google LLC
@@ -458597,6 +458664,7 @@
 136.158.82.89    # PH  AS17639   Converge ICT Solutions Inc.
 136.158.82.109   # PH  AS17639   Converge ICT Solutions Inc.
 136.158.82.137   # PH  AS17639   Converge ICT Solutions Inc.
+136.158.82.181   # PH  AS17639   Converge ICT Solutions Inc.
 136.158.82.213   # PH  AS17639   Converge ICT Solutions Inc.
 136.158.88.62    # PH  AS17639   Converge ICT Solutions Inc.
 136.158.101.135  # PH  AS17639   Converge ICT Solutions Inc.
@@ -478890,6 +478958,7 @@
 142.93.204.143   # US  AS14061   DigitalOcean, LLC
 142.93.204.144   # US  AS14061   DigitalOcean, LLC
 142.93.204.145   # US  AS14061   DigitalOcean, LLC
+142.93.204.148   # US  AS14061   DigitalOcean, LLC
 142.93.204.153   # US  AS14061   DigitalOcean, LLC
 142.93.204.158   # US  AS14061   DigitalOcean, LLC
 142.93.204.173   # US  AS14061   DigitalOcean, LLC
@@ -485836,6 +485905,7 @@
 143.244.45.241   # UA  AS60068   Datacamp Limited
 143.244.45.242   # UA  AS60068   Datacamp Limited
 143.244.46.99    # UA  AS212238  Datacamp Limited
+143.244.46.111   # UA  AS212238  Datacamp Limited
 143.244.46.232   # UA  AS212238  Datacamp Limited
 143.244.47.67    # US  AS212238  Datacamp Limited
 143.244.47.68    # US  AS212238  Datacamp Limited
@@ -496122,6 +496192,7 @@
 146.190.83.212   # SG  AS14061   DigitalOcean, LLC
 146.190.83.218   # SG  AS14061   DigitalOcean, LLC
 146.190.83.225   # SG  AS14061   DigitalOcean, LLC
+146.190.83.239   # SG  AS14061   DigitalOcean, LLC
 146.190.84.4     # SG  AS14061   DigitalOcean, LLC
 146.190.84.23    # SG  AS14061   DigitalOcean, LLC
 146.190.84.41    # SG  AS14061   DigitalOcean, LLC
@@ -498037,6 +498108,7 @@
 146.190.255.64   # CA  AS14061   DigitalOcean, LLC
 146.190.255.72   # CA  AS14061   DigitalOcean, LLC
 146.190.255.91   # CA  AS14061   DigitalOcean, LLC
+146.190.255.92   # CA  AS14061   DigitalOcean, LLC
 146.190.255.137  # CA  AS14061   DigitalOcean, LLC
 146.190.255.138  # CA  AS14061   DigitalOcean, LLC
 146.190.255.162  # CA  AS14061   DigitalOcean, LLC
@@ -512646,6 +512718,7 @@
 152.53.131.206   # DE  AS197540  netcup GmbH
 152.53.132.141   # DE  AS197540  netcup GmbH
 152.53.133.214   # DE  AS197540  netcup GmbH
+152.53.134.244   # DE  AS197540  netcup GmbH
 152.53.135.52    # DE  AS197540  netcup GmbH
 152.53.136.163   # DE  AS197540  netcup GmbH
 152.53.137.7     # DE  AS197540  netcup GmbH
@@ -523735,6 +523808,7 @@
 157.230.8.254    # US  AS14061   DigitalOcean, LLC
 157.230.8.255    # US  AS14061   DigitalOcean, LLC
 157.230.9.5      # US  AS14061   DigitalOcean, LLC
+157.230.9.14     # US  AS14061   DigitalOcean, LLC
 157.230.9.17     # US  AS14061   DigitalOcean, LLC
 157.230.9.19     # US  AS14061   DigitalOcean, LLC
 157.230.9.23     # US  AS14061   DigitalOcean, LLC
@@ -523743,13 +523817,24 @@
 157.230.9.49     # US  AS14061   DigitalOcean, LLC
 157.230.9.61     # US  AS14061   DigitalOcean, LLC
 157.230.9.65     # US  AS14061   DigitalOcean, LLC
+157.230.9.67     # US  AS14061   DigitalOcean, LLC
+157.230.9.74     # US  AS14061   DigitalOcean, LLC
+157.230.9.97     # US  AS14061   DigitalOcean, LLC
+157.230.9.98     # US  AS14061   DigitalOcean, LLC
 157.230.9.109    # US  AS14061   DigitalOcean, LLC
+157.230.9.111    # US  AS14061   DigitalOcean, LLC
 157.230.9.113    # US  AS14061   DigitalOcean, LLC
 157.230.9.117    # US  AS14061   DigitalOcean, LLC
+157.230.9.123    # US  AS14061   DigitalOcean, LLC
+157.230.9.143    # US  AS14061   DigitalOcean, LLC
 157.230.9.146    # US  AS14061   DigitalOcean, LLC
+157.230.9.148    # US  AS14061   DigitalOcean, LLC
+157.230.9.158    # US  AS14061   DigitalOcean, LLC
+157.230.9.163    # US  AS14061   DigitalOcean, LLC
 157.230.9.164    # US  AS14061   DigitalOcean, LLC
 157.230.9.178    # US  AS14061   DigitalOcean, LLC
 157.230.9.187    # US  AS14061   DigitalOcean, LLC
+157.230.9.191    # US  AS14061   DigitalOcean, LLC
 157.230.9.192    # US  AS14061   DigitalOcean, LLC
 157.230.9.214    # US  AS14061   DigitalOcean, LLC
 157.230.9.226    # US  AS14061   DigitalOcean, LLC
@@ -534804,6 +534889,7 @@
 159.65.223.6     # US  AS14061   DigitalOcean, LLC
 159.65.223.11    # US  AS14061   DigitalOcean, LLC
 159.65.223.33    # US  AS14061   DigitalOcean, LLC
+159.65.223.51    # US  AS14061   DigitalOcean, LLC
 159.65.223.68    # US  AS14061   DigitalOcean, LLC
 159.65.223.83    # US  AS14061   DigitalOcean, LLC
 159.65.223.86    # US  AS14061   DigitalOcean, LLC
@@ -582118,6 +582204,7 @@
 167.104.100.77   # US  -         -
 167.104.104.82   # US  -         -
 167.104.104.83   # US  -         -
+167.104.108.91   # US  -         -
 167.104.160.76   # US  -         -
 167.104.160.87   # US  -         -
 167.104.160.239  # US  -         -
@@ -595292,6 +595379,7 @@
 170.78.196.205   # BR  AS266305  CLICK SBS LTDA ME
 170.78.198.35    # BR  AS28343   UNIFIQUE TELECOMUNICACOES S/A
 170.78.198.193   # BR  AS28343   UNIFIQUE TELECOMUNICACOES S/A
+170.78.210.117   # MX  AS270158  Wantelco SAS de CV
 170.78.220.55    # AR  AS27927   Coop. Popular de Elec., Obras y Servicios Pub. de Santa Rosa LTDA
 170.78.229.185   # BR  AS266280  Saga Internet
 170.78.239.31    # BR  AS264909  BRConnect Telecomunicacoes LTDA
@@ -616798,6 +616886,7 @@
 175.107.208.250  # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 175.107.208.252  # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 175.107.208.254  # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+175.107.211.1    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 175.107.211.86   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 175.107.211.91   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 175.107.211.114  # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -620580,6 +620669,7 @@
 176.103.7.130    # UA  AS56812   CHP Zarko Alexandr Ivanovich
 176.103.7.232    # UA  AS56812   CHP Zarko Alexandr Ivanovich
 176.103.11.109   # UA  AS56812   CHP Zarko Alexandr Ivanovich
+176.103.13.88    # UA  AS56812   CHP Zarko Alexandr Ivanovich
 176.103.13.219   # UA  AS56812   CHP Zarko Alexandr Ivanovich
 176.103.14.124   # UA  AS56812   CHP Zarko Alexandr Ivanovich
 176.103.15.39    # UA  AS56812   CHP Zarko Alexandr Ivanovich
@@ -622468,6 +622558,7 @@
 176.195.109.157  # RU  AS12714   PJSC MegaFon
 176.195.114.63   # RU  AS12714   PJSC MegaFon
 176.195.116.55   # RU  AS12714   PJSC MegaFon
+176.195.116.183  # RU  AS12714   PJSC MegaFon
 176.195.122.209  # RU  AS12714   PJSC MegaFon
 176.195.127.156  # RU  AS12714   PJSC MegaFon
 176.195.131.54   # RU  AS12714   PJSC MegaFon
@@ -627486,6 +627577,7 @@
 178.48.181.11    # HU  AS21334   One Hungary Ltd.
 178.48.181.39    # HU  AS21334   One Hungary Ltd.
 178.48.181.41    # HU  AS21334   One Hungary Ltd.
+178.48.181.49    # HU  AS21334   One Hungary Ltd.
 178.48.181.51    # HU  AS21334   One Hungary Ltd.
 178.48.181.53    # HU  AS21334   One Hungary Ltd.
 178.48.181.63    # HU  AS21334   One Hungary Ltd.
@@ -641227,6 +641319,7 @@
 180.101.184.147  # CN  AS4134    CHINANET-BACKBONE
 180.101.184.193  # CN  AS4134    CHINANET-BACKBONE
 180.101.226.115  # CN  AS4134    CHINANET-BACKBONE
+180.102.10.30    # CN  AS4134    CHINANET-BACKBONE
 180.102.22.96    # CN  AS134756  CHINANET Nanjing Jishan IDC network
 180.102.110.140  # CN  AS134756  CHINANET Nanjing Jishan IDC network
 180.102.110.142  # CN  AS134756  CHINANET Nanjing Jishan IDC network
@@ -641877,6 +641970,7 @@
 180.165.5.156    # CN  AS4812    China Telecom (Group)
 180.165.6.164    # CN  AS4812    China Telecom (Group)
 180.165.6.168    # CN  AS4812    China Telecom (Group)
+180.165.9.148    # CN  AS4812    China Telecom (Group)
 180.165.9.192    # CN  AS4812    China Telecom (Group)
 180.165.11.113   # CN  AS4812    China Telecom (Group)
 180.165.11.150   # CN  AS4812    China Telecom (Group)
@@ -643727,6 +643821,7 @@
 181.42.20.41     # CL  AS27651   ENTEL CHILE S.A.
 181.42.20.170    # CL  AS27651   ENTEL CHILE S.A.
 181.42.20.251    # CL  AS27651   ENTEL CHILE S.A.
+181.42.21.4      # CL  AS27651   ENTEL CHILE S.A.
 181.42.21.198    # CL  AS27651   ENTEL CHILE S.A.
 181.42.21.206    # CL  AS27651   ENTEL CHILE S.A.
 181.42.23.116    # CL  AS27651   ENTEL CHILE S.A.
@@ -648617,6 +648712,7 @@
 181.176.136.33   # PE  AS262210  VIETTEL PERÚ S.A.C.
 181.176.136.42   # PE  AS262210  VIETTEL PERÚ S.A.C.
 181.176.136.47   # PE  AS262210  VIETTEL PERÚ S.A.C.
+181.176.136.59   # PE  AS262210  VIETTEL PERÚ S.A.C.
 181.176.136.62   # PE  AS262210  VIETTEL PERÚ S.A.C.
 181.177.9.119    # AR  AS264642  TELESISTEMA S.R.L.
 181.177.24.213   # AR  AS264642  TELESISTEMA S.R.L.
@@ -655538,6 +655634,7 @@
 183.136.205.50   # CN  AS136188  NINGBO, ZHEJIANG Province, P.R.China.
 183.136.206.130  # CN  AS136188  NINGBO, ZHEJIANG Province, P.R.China.
 183.136.206.215  # CN  AS136188  NINGBO, ZHEJIANG Province, P.R.China.
+183.141.113.1    # CN  AS4134    CHINANET-BACKBONE
 183.141.126.121  # CN  AS4134    CHINANET-BACKBONE
 183.141.161.10   # CN  AS4134    CHINANET-BACKBONE
 183.141.207.168  # CN  AS4134    CHINANET-BACKBONE
@@ -691880,6 +691977,7 @@
 189.156.240.126  # MX  AS8151    UNINET
 189.156.240.170  # MX  AS8151    UNINET
 189.156.240.186  # MX  AS8151    UNINET
+189.156.241.52   # MX  AS8151    UNINET
 189.156.241.56   # MX  AS8151    UNINET
 189.156.242.25   # MX  AS8151    UNINET
 189.156.243.157  # MX  AS8151    UNINET
@@ -706673,6 +706771,7 @@
 193.35.226.146   # IT  AS56962   RHS s.r.l.
 193.35.226.252   # IT  AS56962   RHS s.r.l.
 193.35.230.20    # IR  AS201691  Fannavari Etelaate Samane Kavoshgar Ide Ltd.
+193.36.73.106    # US  AS215081  Cheuk Wang Wu trading as Zesty Technologies
 193.36.84.21     # DE  AS212552  BitCommand LLC
 193.36.84.65     # DE  AS212552  BitCommand LLC
 193.36.84.79     # DE  AS212552  BitCommand LLC
@@ -723140,6 +723239,8 @@
 197.158.16.56    # MZ  AS30619   TMCEL - Moçambique Telecom, SA
 197.158.16.88    # MZ  AS30619   TMCEL - Moçambique Telecom, SA
 197.158.16.113   # MZ  AS30619   TMCEL - Moçambique Telecom, SA
+197.158.16.122   # MZ  AS30619   TMCEL - Moçambique Telecom, SA
+197.158.17.254   # MZ  AS30619   TMCEL - Moçambique Telecom, SA
 197.158.19.74    # MZ  AS30619   TMCEL - Moçambique Telecom, SA
 197.158.21.24    # MZ  AS30619   TMCEL - Moçambique Telecom, SA
 197.158.21.111   # MZ  AS30619   TMCEL - Moçambique Telecom, SA
@@ -724293,6 +724394,7 @@
 198.35.45.165    # US  AS25820   IT7 Networks Inc
 198.36.201.242   # US  AS209     CenturyLink Communications, LLC
 198.37.31.22     # US  AS33515   City of Monroe
+198.37.31.43     # US  AS33515   City of Monroe
 198.37.100.245   # US  AS397373  H4Y Technologies LLC
 198.37.105.86    # US  AS397373  H4Y Technologies LLC
 198.37.105.199   # US  AS397373  H4Y Technologies LLC
@@ -726190,20 +726292,28 @@
 198.211.99.16    # US  AS14061   DigitalOcean, LLC
 198.211.99.18    # US  AS14061   DigitalOcean, LLC
 198.211.99.38    # US  AS14061   DigitalOcean, LLC
+198.211.99.48    # US  AS14061   DigitalOcean, LLC
+198.211.99.58    # US  AS14061   DigitalOcean, LLC
 198.211.99.63    # US  AS14061   DigitalOcean, LLC
 198.211.99.75    # US  AS14061   DigitalOcean, LLC
+198.211.99.87    # US  AS14061   DigitalOcean, LLC
 198.211.99.89    # US  AS14061   DigitalOcean, LLC
 198.211.99.95    # US  AS14061   DigitalOcean, LLC
 198.211.99.97    # US  AS14061   DigitalOcean, LLC
 198.211.99.101   # US  AS14061   DigitalOcean, LLC
 198.211.99.108   # US  AS14061   DigitalOcean, LLC
+198.211.99.119   # US  AS14061   DigitalOcean, LLC
+198.211.99.124   # US  AS14061   DigitalOcean, LLC
 198.211.99.126   # US  AS14061   DigitalOcean, LLC
+198.211.99.136   # US  AS14061   DigitalOcean, LLC
 198.211.99.145   # US  AS14061   DigitalOcean, LLC
 198.211.99.149   # US  AS14061   DigitalOcean, LLC
+198.211.99.157   # US  AS14061   DigitalOcean, LLC
 198.211.99.165   # US  AS14061   DigitalOcean, LLC
 198.211.99.190   # US  AS14061   DigitalOcean, LLC
 198.211.99.203   # US  AS14061   DigitalOcean, LLC
 198.211.99.204   # US  AS14061   DigitalOcean, LLC
+198.211.99.229   # US  AS14061   DigitalOcean, LLC
 198.211.99.235   # US  AS14061   DigitalOcean, LLC
 198.211.99.250   # US  AS14061   DigitalOcean, LLC
 198.211.99.252   # US  AS14061   DigitalOcean, LLC
@@ -727915,6 +728025,7 @@
 200.8.77.159     # VE  AS21826   Corporación Telemic C.A.
 200.8.77.210     # VE  AS21826   Corporación Telemic C.A.
 200.8.77.234     # VE  AS21826   Corporación Telemic C.A.
+200.8.77.235     # VE  AS21826   Corporación Telemic C.A.
 200.8.95.25      # VE  AS21826   Corporación Telemic C.A.
 200.8.95.247     # VE  AS21826   Corporación Telemic C.A.
 200.8.109.18     # VE  AS21826   Corporación Telemic C.A.
@@ -728737,6 +728848,7 @@
 200.59.89.168    # AR  AS10617   SION S.A
 200.59.89.179    # AR  AS10617   SION S.A
 200.59.89.181    # AR  AS10617   SION S.A
+200.59.89.192    # AR  AS10617   SION S.A
 200.59.89.202    # AR  AS10617   SION S.A
 200.59.89.228    # AR  AS10617   SION S.A
 200.59.89.234    # AR  AS10617   SION S.A
@@ -733168,6 +733280,7 @@
 201.93.161.154   # BR  AS27699   TELEFÔNICA BRASIL S.A
 201.93.162.76    # BR  AS27699   TELEFÔNICA BRASIL S.A
 201.93.183.181   # BR  AS27699   TELEFÔNICA BRASIL S.A
+201.93.223.187   # BR  AS27699   TELEFÔNICA BRASIL S.A
 201.93.237.111   # BR  AS27699   TELEFÔNICA BRASIL S.A
 201.93.246.246   # BR  AS27699   TELEFÔNICA BRASIL S.A
 201.94.149.8     # CL  AS271896  HENRIQUEZ TELECOMUNICACIONES LIMITADA (WILCOM)
@@ -735691,6 +735804,7 @@
 202.47.53.4      # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.53.7      # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.53.14     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+202.47.53.29     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.53.39     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.53.43     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 202.47.53.44     # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -736802,6 +736916,7 @@
 202.129.29.20    # TH  AS9931    National Telecom Public Company Limited
 202.129.35.8     # TH  AS9931    National Telecom Public Company Limited
 202.129.196.107  # IN  AS45284   Wireline Solution India Pvt Ltd.
+202.129.198.7    # IN  AS45284   Wireline Solution India Pvt Ltd.
 202.129.198.130  # IN  AS45284   Wireline Solution India Pvt Ltd.
 202.129.198.133  # IN  AS45284   Wireline Solution India Pvt Ltd.
 202.129.205.81   # TH  AS132300  NIPA TECHNOLOGY CO., LTD
@@ -750365,6 +750480,7 @@
 207.175.213.230  # US  AS396982  Google LLC
 207.175.213.233  # US  AS396982  Google LLC
 207.175.213.249  # US  AS396982  Google LLC
+207.175.214.8    # US  AS396982  Google LLC
 207.175.214.50   # US  AS396982  Google LLC
 207.175.214.59   # US  AS396982  Google LLC
 207.175.214.86   # US  AS396982  Google LLC
@@ -757717,6 +757833,7 @@
 209.38.231.158   # DE  AS14061   DigitalOcean, LLC
 209.38.231.186   # DE  AS14061   DigitalOcean, LLC
 209.38.231.200   # DE  AS14061   DigitalOcean, LLC
+209.38.231.217   # DE  AS14061   DigitalOcean, LLC
 209.38.231.218   # DE  AS14061   DigitalOcean, LLC
 209.38.231.252   # DE  AS14061   DigitalOcean, LLC
 209.38.232.66    # DE  AS14061   DigitalOcean, LLC
@@ -761494,6 +761611,7 @@
 211.115.170.9    # KR  AS4766    Korea Telecom
 211.115.184.190  # KR  AS4766    Korea Telecom
 211.115.190.104  # KR  AS4766    Korea Telecom
+211.115.190.243  # KR  AS4766    Korea Telecom
 211.115.191.84   # KR  AS4766    Korea Telecom
 211.115.191.123  # KR  AS4766    Korea Telecom
 211.116.107.220  # KR  AS17854   SK Broadband Co Ltd
@@ -765262,6 +765380,7 @@
 213.5.193.136    # UA  AS50012   LLC "BEST-LINK"
 213.5.193.143    # UA  AS50012   LLC "BEST-LINK"
 213.5.193.182    # UA  AS50012   LLC "BEST-LINK"
+213.5.195.29     # UA  AS50012   LLC "BEST-LINK"
 213.5.196.132    # UA  AS50012   LLC "BEST-LINK"
 213.5.196.133    # UA  AS50012   LLC "BEST-LINK"
 213.5.196.148    # UA  AS50012   LLC "BEST-LINK"
@@ -774945,6 +775064,7 @@
 217.69.6.216     # FR  AS20473   The Constant Company, LLC
 217.69.7.246     # FR  AS20473   The Constant Company, LLC
 217.69.10.182    # FR  AS20473   The Constant Company, LLC
+217.69.10.232    # FR  AS20473   The Constant Company, LLC
 217.69.11.56     # FR  AS20473   The Constant Company, LLC
 217.69.11.197    # FR  AS20473   The Constant Company, LLC
 217.69.15.186    # FR  AS20473   The Constant Company, LLC
@@ -782397,6 +782517,7 @@
 220.235.145.228  # AU  AS7545    TPG Telecom Limited
 220.235.173.99   # AU  AS7545    TPG Telecom Limited
 220.235.188.53   # AU  AS7545    TPG Telecom Limited
+220.235.191.87   # AU  AS7545    TPG Telecom Limited
 220.235.225.112  # AU  AS7545    TPG Telecom Limited
 220.235.225.166  # AU  AS7545    TPG Telecom Limited
 220.235.227.126  # AU  AS7545    TPG Telecom Limited
