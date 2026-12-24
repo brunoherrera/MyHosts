@@ -1,10 +1,10 @@
 #
 # Aggregated Blocklist for AbuseIPDB: A list of the most reported IP addresses.
 #
-# Last updated:           2026-12-24 03:34:00 UTC
+# Last updated:           2026-12-24 04:34:03 UTC
 # Confidence level:       ~100%
 # Filename:               abuseipdb-s100-365d.ipv4
-# Number of ips:          789907
+# Number of ips:          789938
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -27453,6 +27453,7 @@
 14.192.214.111   # MY  AS9534    Binariang Berhad
 14.192.214.112   # MY  AS9534    Binariang Berhad
 14.192.214.113   # MY  AS9534    Binariang Berhad
+14.192.214.114   # MY  AS9534    Binariang Berhad
 14.192.214.115   # MY  AS9534    Binariang Berhad
 14.192.214.116   # MY  AS9534    Binariang Berhad
 14.192.214.117   # MY  AS9534    Binariang Berhad
@@ -149401,6 +149402,8 @@
 37.19.221.200    # US  AS212238  Datacamp Limited
 37.19.221.201    # US  AS212238  Datacamp Limited
 37.19.221.203    # US  AS212238  Datacamp Limited
+37.19.221.226    # US  AS212238  Datacamp Limited
+37.19.221.227    # US  AS212238  Datacamp Limited
 37.19.221.228    # US  AS212238  Datacamp Limited
 37.19.221.229    # US  AS212238  Datacamp Limited
 37.19.221.231    # US  AS212238  Datacamp Limited
@@ -149410,12 +149413,14 @@
 37.19.221.235    # US  AS212238  Datacamp Limited
 37.19.221.236    # US  AS212238  Datacamp Limited
 37.19.221.237    # US  AS212238  Datacamp Limited
+37.19.221.238    # US  AS212238  Datacamp Limited
 37.19.221.239    # US  AS212238  Datacamp Limited
 37.19.221.240    # US  AS212238  Datacamp Limited
 37.19.221.242    # US  AS212238  Datacamp Limited
 37.19.221.243    # US  AS212238  Datacamp Limited
 37.19.221.244    # US  AS212238  Datacamp Limited
 37.19.221.245    # US  AS212238  Datacamp Limited
+37.19.221.247    # US  AS212238  Datacamp Limited
 37.19.221.248    # US  AS212238  Datacamp Limited
 37.19.223.7      # AT  AS212238  Datacamp Limited
 37.19.223.16     # AT  AS212238  Datacamp Limited
@@ -222208,6 +222213,7 @@
 50.117.36.5      # US  AS834     IPXO LLC
 50.117.36.6      # US  AS834     IPXO LLC
 50.117.36.8      # US  AS834     IPXO LLC
+50.117.36.12     # US  AS834     IPXO LLC
 50.117.36.14     # US  AS834     IPXO LLC
 50.117.36.15     # US  AS834     IPXO LLC
 50.117.36.16     # US  AS834     IPXO LLC
@@ -293545,6 +293551,7 @@
 84.75.150.59     # CH  -         -
 84.75.150.60     # CH  -         -
 84.75.150.61     # CH  -         -
+84.75.150.62     # CH  -         -
 84.75.150.63     # CH  -         -
 84.75.150.64     # CH  -         -
 84.75.150.65     # CH  -         -
@@ -337136,6 +337143,7 @@
 101.53.225.224   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.225.226   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.225.229   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+101.53.225.230   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.18    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.21    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 101.53.228.46    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -344516,12 +344524,14 @@
 103.31.93.189    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.31.93.197    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.31.93.199    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+103.31.93.203    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.31.93.208    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.31.93.218    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.31.93.219    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.31.93.220    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.31.93.224    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.31.93.239    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+103.31.93.240    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.31.93.242    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.31.93.243    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 103.31.93.246    # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -376647,21 +376657,26 @@
 107.149.152.8    # US  AS54600   PEG TECH INC
 107.149.152.16   # US  AS54600   PEG TECH INC
 107.149.152.22   # US  AS54600   PEG TECH INC
+107.149.152.23   # US  AS54600   PEG TECH INC
 107.149.152.24   # US  AS54600   PEG TECH INC
 107.149.152.25   # US  AS54600   PEG TECH INC
 107.149.152.26   # US  AS54600   PEG TECH INC
 107.149.152.37   # US  AS54600   PEG TECH INC
+107.149.152.42   # US  AS54600   PEG TECH INC
 107.149.152.43   # US  AS54600   PEG TECH INC
 107.149.152.49   # US  AS54600   PEG TECH INC
 107.149.152.51   # US  AS54600   PEG TECH INC
 107.149.152.52   # US  AS54600   PEG TECH INC
+107.149.152.56   # US  AS54600   PEG TECH INC
 107.149.152.59   # US  AS54600   PEG TECH INC
+107.149.152.63   # US  AS54600   PEG TECH INC
 107.149.152.67   # US  AS54600   PEG TECH INC
 107.149.152.70   # US  AS54600   PEG TECH INC
 107.149.152.76   # US  AS54600   PEG TECH INC
 107.149.152.87   # US  AS54600   PEG TECH INC
 107.149.152.100  # US  AS54600   PEG TECH INC
 107.149.152.106  # US  AS54600   PEG TECH INC
+107.149.152.120  # US  AS54600   PEG TECH INC
 107.149.152.122  # US  AS54600   PEG TECH INC
 107.149.152.136  # US  AS54600   PEG TECH INC
 107.149.152.156  # US  AS54600   PEG TECH INC
@@ -390391,6 +390406,7 @@
 112.122.239.11   # CN  AS140726  UNICOM AnHui province network
 112.122.239.13   # CN  AS140726  UNICOM AnHui province network
 112.122.239.18   # CN  AS140726  UNICOM AnHui province network
+112.122.239.19   # CN  AS140726  UNICOM AnHui province network
 112.122.239.23   # CN  AS140726  UNICOM AnHui province network
 112.122.239.30   # CN  AS140726  UNICOM AnHui province network
 112.122.239.35   # CN  AS140726  UNICOM AnHui province network
@@ -390400,7 +390416,10 @@
 112.122.239.78   # CN  AS140726  UNICOM AnHui province network
 112.122.239.102  # CN  AS140726  UNICOM AnHui province network
 112.122.239.105  # CN  AS140726  UNICOM AnHui province network
+112.122.239.107  # CN  AS140726  UNICOM AnHui province network
 112.122.239.116  # CN  AS140726  UNICOM AnHui province network
+112.122.239.130  # CN  AS140726  UNICOM AnHui province network
+112.122.239.132  # CN  AS140726  UNICOM AnHui province network
 112.122.239.134  # CN  AS140726  UNICOM AnHui province network
 112.122.239.137  # CN  AS140726  UNICOM AnHui province network
 112.122.239.142  # CN  AS140726  UNICOM AnHui province network
@@ -473901,6 +473920,7 @@
 139.135.45.167   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 139.135.45.168   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 139.135.45.172   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+139.135.45.174   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 139.135.45.175   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 139.135.45.176   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 139.135.45.177   # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
@@ -522990,11 +523010,17 @@
 156.146.41.222   # IT  AS212238  Datacamp Limited
 156.146.42.164   # US  AS60068   Datacamp Limited
 156.146.42.165   # US  AS60068   Datacamp Limited
+156.146.45.101   # HK  AS212238  Datacamp Limited
 156.146.45.110   # HK  AS212238  Datacamp Limited
 156.146.45.112   # HK  AS212238  Datacamp Limited
 156.146.45.132   # HK  AS212238  Datacamp Limited
+156.146.45.133   # HK  AS212238  Datacamp Limited
+156.146.45.154   # HK  AS212238  Datacamp Limited
 156.146.45.194   # HK  AS212238  Datacamp Limited
+156.146.45.203   # HK  AS212238  Datacamp Limited
 156.146.45.204   # HK  AS212238  Datacamp Limited
+156.146.45.212   # HK  AS212238  Datacamp Limited
+156.146.45.214   # HK  AS212238  Datacamp Limited
 156.146.47.233   # US  AS212238  Datacamp Limited
 156.146.47.236   # US  AS212238  Datacamp Limited
 156.146.54.52    # US  AS212238  Datacamp Limited
@@ -529817,6 +529843,7 @@
 157.245.145.39   # SG  AS14061   DigitalOcean, LLC
 157.245.145.51   # SG  AS14061   DigitalOcean, LLC
 157.245.145.58   # SG  AS14061   DigitalOcean, LLC
+157.245.145.62   # SG  AS14061   DigitalOcean, LLC
 157.245.145.81   # SG  AS14061   DigitalOcean, LLC
 157.245.145.104  # SG  AS14061   DigitalOcean, LLC
 157.245.145.105  # SG  AS14061   DigitalOcean, LLC
@@ -538724,6 +538751,7 @@
 159.89.225.85    # US  AS14061   DigitalOcean, LLC
 159.89.225.101   # US  AS14061   DigitalOcean, LLC
 159.89.225.102   # US  AS14061   DigitalOcean, LLC
+159.89.225.106   # US  AS14061   DigitalOcean, LLC
 159.89.225.108   # US  AS14061   DigitalOcean, LLC
 159.89.225.112   # US  AS14061   DigitalOcean, LLC
 159.89.225.118   # US  AS14061   DigitalOcean, LLC
@@ -708672,6 +708700,7 @@
 193.32.249.218   # NL  AS39351   31173 Services AB
 193.32.249.219   # NL  AS39351   31173 Services AB
 193.32.249.220   # NL  AS39351   31173 Services AB
+193.32.249.221   # NL  AS39351   31173 Services AB
 193.32.249.222   # NL  AS39351   31173 Services AB
 193.32.249.223   # NL  AS39351   31173 Services AB
 193.32.249.224   # NL  AS39351   31173 Services AB
@@ -708694,6 +708723,7 @@
 193.32.249.246   # NL  AS39351   31173 Services AB
 193.32.249.247   # NL  AS39351   31173 Services AB
 193.32.249.248   # NL  AS39351   31173 Services AB
+193.32.249.249   # NL  AS39351   31173 Services AB
 193.32.249.250   # NL  AS39351   31173 Services AB
 193.32.249.251   # NL  AS39351   31173 Services AB
 193.32.249.252   # NL  AS39351   31173 Services AB
@@ -728612,6 +728642,7 @@
 198.211.109.71   # US  AS14061   DigitalOcean, LLC
 198.211.109.75   # US  AS14061   DigitalOcean, LLC
 198.211.109.83   # US  AS14061   DigitalOcean, LLC
+198.211.109.88   # US  AS14061   DigitalOcean, LLC
 198.211.109.100  # US  AS14061   DigitalOcean, LLC
 198.211.109.113  # US  AS14061   DigitalOcean, LLC
 198.211.109.114  # US  AS14061   DigitalOcean, LLC
